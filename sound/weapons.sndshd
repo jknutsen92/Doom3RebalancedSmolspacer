@@ -1387,7 +1387,7 @@ player_thumper_raise {
 player_thumper_fire_discharge {
 	minDistance	5
 	maxDistance	30
-	volume 		0
+	volume 		2
 
 	sound/weapons/thumper/thumper_fire_discharge.wav
 }
@@ -1404,7 +1404,7 @@ player_thumper_fire_thump {
 player_thumper_reload_action {
 	minDistance	2
 	maxDistance	15
-	volume		0
+	volume		-5
 
 	sound/weapons/thumper/thumper_reload_action.wav
 }
@@ -1412,7 +1412,7 @@ player_thumper_reload_action {
 player_thumper_reload_tube_pop {
 	minDistance	2
 	maxDistance	15
-	volume		0
+	volume		-4
 
 	sound/weapons/thumper/thumper_reload_tube_pop.wav
 }
@@ -1420,7 +1420,7 @@ player_thumper_reload_tube_pop {
 player_thumper_reload_grenade_click {
 	minDistance	2
 	maxDistance	15
-	volume		0
+	volume		-3
 
 	sound/weapons/thumper/thumper_reload_grenade_click.wav
 }
@@ -1428,7 +1428,7 @@ player_thumper_reload_grenade_click {
 player_thumper_reload_tube {
 	minDistance	2
 	maxDistance	15
-	volume		0
+	volume		2
 	
 	sound/weapons/thumper/thumper_reload_tube_load.wav
 }

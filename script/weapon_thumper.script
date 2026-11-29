@@ -21,6 +21,7 @@ object weapon_thumper : weapon_base {
 	float		spread;
 	float		fuse_start;
 	float 		next_attack;
+	float 		power;
 	entity		projectile;
 	
 	void		init();
@@ -29,6 +30,7 @@ object weapon_thumper : weapon_base {
 	void		Raise();
 	void		Idle();
 	void		Fire();
+	void 		Launch();
 	void 		Reload();
 	void 		Switch();
 	void		EnterCinematic();
@@ -37,7 +39,8 @@ object weapon_thumper : weapon_base {
 };
 
 void weapon_thumper::init() {
-	spread = getFloatKey( "spread" );
+	spread 	= getFloatKey( "spread" );
+	power 	= getFloatKey("launchPower");
 	next_attack = 0;
 	weaponState( "Raise", 0 );
 }
@@ -88,12 +91,23 @@ void weapon_thumper::Fire() {
 	if (ammoInClip() < 1 && currentTime > next_attack) {
 		startSound("snd_empty", SND_CHANNEL_WEAPON, false);
 		next_attack = currentTime + THUMPER_DRYFIRE_DELAY;
+		weaponState("Idle", THUMPER_FIRE_TO_IDLE);
 	}
 	else {
-		// TODO implement this
-		sys.println("Firing");
+		projectile = createProjectile();
+		playAnim(ANIMCHANNEL_ALL, "fire");
+		waitUntil(animDone(ANIMCHANNEL_ALL, THUMPER_FIRE_TO_IDLE));
+		weaponState("Reload", THUMPER_FIRE_TO_IDLE);
 	}
-	weaponState("Idle", THUMPER_FIRE_TO_IDLE);
+}
+
+void weapon_thumper::Launch() {
+	if (projectile) {
+		projectile.show();
+		projectile.unbind();
+		launchProjectiles(1, spread, 0, power, 1);
+		projectile = $null_entity;
+	}
 }
 
 void weapon_thumper::Reload() {
@@ -107,10 +121,11 @@ void weapon_thumper::Reload() {
 	}
 	addToClip(1);
 	weaponReady();
+	weaponState("Idle", THUMPER_IDLE_TO_RELOAD);
 }
 
 void weapon_thumper::Switch() {
-	sys.println("Switching ammo types");
+	// sys.println("Switching ammo types");
 	weaponState("Idle", 0);
 }
 

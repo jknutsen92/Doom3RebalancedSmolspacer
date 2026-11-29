@@ -15,9 +15,10 @@ model viewmodel_thumper {
 
 	anim noammo					models/md5/weapons/thumper_view/idle.md5anim
 
-	anim fire1 					models/md5/weapons/thumper_view/fire1.md5anim {
+	anim fire 					models/md5/weapons/thumper_view/fire1.md5anim {
 		frame 1					sound_voice			player_thumper_fire_discharge
 		frame 6					sound_weapon		player_thumper_fire_thump
+		frame 6					object_call			Launch
 	}
 
 	anim reload					models/md5/weapons/thumper_view/reload.md5anim {
@@ -54,6 +55,7 @@ entityDef weapon_thumper {
 
 	"weapon_scriptobject"		"weapon_thumper"
 	"def_projectile"			"projectile_grenade_thumper"
+	"launchPower"				"1.5"
 	"ammoType"					"ammo_grenades"
 	"ammoRequired"				"1"
 	"clipSize"					"1"
@@ -118,7 +120,7 @@ entityDef projectile_grenade_thumper {
 								
 	"launchFromBarrel"			"1"
 	"health"					"0"					// amount of damage projectile can take if damaged (0 means it can't be destroyed)
-	"velocity"					"300 0 300"
+	"velocity"					"300 0 1000"
 	"angular_velocity"			"0 0 10"			// how the projectile is rotating when it leaves the gun
 	"thrust"					"0"					// the rate of acceleration (always in the direction of the projectiles model)
 	"thrust_start"				"0"					// when to start accelerating
@@ -126,7 +128,7 @@ entityDef projectile_grenade_thumper {
 	"linear_friction"			"0.8"
 	"angular_friction"			"0.7"
 	"contact_friction"			"0.8"
-	"bounce"					"0.6"				// how much speed a projectile retains when it bounces off of objects (coefficient of restitution).  0 means no bounce.
+	"bounce"					"0.7"				// how much speed a projectile retains when it bounces off of objects (coefficient of restitution).  0 means no bounce.
 	"mass"						"10"
 	"gravity"					"1066"				// how much gravity affects the trajectory.  gravity direction is same as the entity that fired it.
 	"fuse"						"3"					// how long before the projectile is removed or self-detonates.  Use 0 for beam weapons (velocity == distance).
