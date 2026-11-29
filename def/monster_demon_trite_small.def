@@ -11,7 +11,7 @@ entityDef monster_demon_trite_small {
 	"model"							"monster_demon_trite_small"
 	"ragdoll"						"monster_demon_trite"
 	
-	"size"							"24 24 32"
+	"size"							"24 24 24"
 	"use_aas"						"aas24"
 	"team"							"1"
 	"rank"							"1"

@@ -1,0 +1,149 @@
+/***********************************************************************
+
+weapon_thumper.script
+
+***********************************************************************/
+
+// mechanical constants
+#define HANDGRENADE_FUSE			3
+#define THUMPER_DRYFIRE_DELAY		0.5
+
+// blend times
+#define THUMPER_IDLE_TO_LOWER		4
+#define THUMPER_IDLE_TO_FIRE		4
+#define THUMPER_RAISE_TO_IDLE		4
+#define THUMPER_FIRE_TO_IDLE		4
+#define THUMPER_IDLE_TO_RELOAD		4
+#define THUMPER_IDLE_TO_NOAMMO		4
+#define THUMPER_IDLE_TO_SWITCH		4
+
+object weapon_thumper : weapon_base {
+	float		spread;
+	float		fuse_start;
+	float 		next_attack;
+	entity		projectile;
+	
+	void		init();
+	
+	void		Lower();
+	void		Raise();
+	void		Idle();
+	void		Fire();
+	void 		Reload();
+	void 		Switch();
+	void		EnterCinematic();
+	void		ExitCinematic();
+	void		OwnerDied();
+};
+
+void weapon_thumper::init() {
+	spread = getFloatKey( "spread" );
+	next_attack = 0;
+	weaponState( "Raise", 0 );
+}
+
+void weapon_thumper::Raise() {
+	weaponRising();
+	playAnim(ANIMCHANNEL_ALL, "raise");
+	waitUntil(animDone(ANIMCHANNEL_ALL, THUMPER_RAISE_TO_IDLE));
+	weaponState("Idle", SHOTGUN_RAISE_TO_IDLE);
+}
+
+void weapon_thumper::Lower() {
+	weaponLowering();
+	playAnim(ANIMCHANNEL_ALL, "putaway");
+	waitUntil(animDone(ANIMCHANNEL_ALL, 0));
+	weaponHolstered();
+	waitUntil(WEAPON_RAISEWEAPON)
+	weaponState("Raise", 0);
+}
+
+void weapon_thumper::Idle() {
+	float loaded = ammoInClip();
+	if (loaded) {
+		weaponReady();
+	}
+	else if (!loaded && ammoAvailable()) {
+		weaponOutOfAmmo();
+		weaponState("Reload", THUMPER_IDLE_TO_RELOAD);
+	}
+
+	playCycle( ANIMCHANNEL_ALL, "idle" );
+	while( 1 ) {
+		if ( WEAPON_LOWERWEAPON ) {
+			weaponState( "Lower", THUMPER_IDLE_TO_LOWER );
+		}
+		if ( WEAPON_ATTACK ) {
+			weaponState( "Fire", THUMPER_IDLE_TO_FIRE );
+		}
+		if (WEAPON_RELOAD) {
+			weaponState("Switch", THUMPER_IDLE_TO_SWITCH);
+		}
+		waitFrame();
+	}
+}
+
+void weapon_thumper::Fire() {
+	float currentTime = sys.getTime();
+	if (ammoInClip() < 1 && currentTime > next_attack) {
+		startSound("snd_empty", SND_CHANNEL_WEAPON, false);
+		next_attack = currentTime + THUMPER_DRYFIRE_DELAY;
+	}
+	else {
+		// TODO implement this
+		sys.println("Firing");
+	}
+	weaponState("Idle", THUMPER_FIRE_TO_IDLE);
+}
+
+void weapon_thumper::Reload() {
+	weaponReloading();
+	playAnim(ANIMCHANNEL_ALL, "reload");
+	while (!animDone(ANIMCHANNEL_ALL, 0)) {
+		if (WEAPON_LOWERWEAPON || WEAPON_RELOAD) {
+			break;
+		}
+		waitFrame();
+	}
+	addToClip(1);
+	weaponReady();
+}
+
+void weapon_thumper::Switch() {
+	sys.println("Switching ammo types");
+	weaponState("Idle", 0);
+}
+
+void weapon_thumper::EnterCinematic() {
+	if ( projectile ) {
+		projectile.remove();
+		projectile = $null_entity;		
+	}
+	weaponState( "Idle", 0 );
+}
+
+void weapon_thumper::ExitCinematic() {
+	weaponState( "Idle", 0 );
+}
+
+void weapon_thumper::WeaponStolen() {
+	if ( projectile ) {
+		projectile.remove();
+		projectile = $null_entity;		
+	}
+}
+
+void weapon_thumper::OwnerDied() {
+	float time_held;
+
+	if ( projectile ) {
+		time_held = sys.getTime() - fuse_start;
+		projectile.show();
+		projectile.unbind();
+
+		// allow grenade to drop
+		launchProjectiles( HANDGRENADE_NUMPROJECTILES, spread, time_held, 0, 1.0 );
+
+		projectile = $null_entity;
+	}
+}

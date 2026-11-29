@@ -156,6 +156,7 @@ model monster_demon_pinky {
 		frame 1							sound_voice snd_pain	
 	}
 	anim stun						models/md5/monsters/pinky/stun.md5anim {
+		ai_no_turn
 		frame 1							sound_voice snd_pain
 		frame 12						sound_body snd_gear
 		frame 18						sound_body snd_handstep

@@ -751,11 +751,11 @@ entityDef player_base {
 	"weapon14_toggle"					"0"
 	"weapon14_allowempty"				"1"
 	
-	"def_weapon15"						""
+	"def_weapon15"						"weapon_thumper"
 	"weapon15_best"						"0"
-	"weapon15_cycle"					"0"
+	"weapon15_cycle"					"1"
 	"weapon15_toggle"					"0"
-	"weapon15_allowempty"				"0"
+	"weapon15_allowempty"				"1"
 
 	"max_ammo_shells"					"72"						// smolspacer
 	"max_ammo_bullets"					"144"						// base values are scaled by the g_maxAmmoScale cvar

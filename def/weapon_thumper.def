@@ -1,0 +1,176 @@
+/***********************************************************************
+
+	weapon_thumper.def
+
+***********************************************************************/
+
+model viewmodel_thumper {
+	mesh 						models/md5/weapons/thumper_view/viewthumper.md5mesh
+
+	anim raise					models/md5/weapons/thumper_view/raise.md5anim {
+		frame 1					sound_weapon 		player_thumper_raise
+	}
+
+	anim idle 					models/md5/weapons/thumper_view/idle.md5anim
+
+	anim noammo					models/md5/weapons/thumper_view/idle.md5anim
+
+	anim fire1 					models/md5/weapons/thumper_view/fire1.md5anim {
+		frame 1					sound_voice			player_thumper_fire_discharge
+		frame 6					sound_weapon		player_thumper_fire_thump
+	}
+
+	anim reload					models/md5/weapons/thumper_view/reload.md5anim {
+		frame 17				sound_weapon		player_thumper_reload_action
+		frame 22				sound_voice			player_thumper_reload_tube_pop
+		frame 62				sound_weapon		player_thumper_reload_tube
+		frame 64				sound_voice			player_thumper_reload_grenade_click
+		frame 72				sound_weapon		player_thumper_reload_action
+	}
+
+	anim putaway				models/md5/weapons/thumper_view/lower.md5anim
+}
+
+entityDef weapon_thumper {
+	"editor_color"				".3 .3 1"
+	"editor_mins"				"-16 -16 0"
+	"editor_maxs"				"16 16 32"
+	"editor_usage"				"Shotgun"
+	"editor_rotatable"			"1"
+
+	"spawnclass"				"idItem"
+	"size"						"32 32 32"
+	"model"						"models/weapons/shotgun/w_shotgun2.lwo"
+	"model_view" 				"viewmodel_thumper"
+	"model_world" 				"worldmodel_thumper"
+	"joint_attach"				"SHOTGUN_ATTACHER"
+	"def_dropItem"				"moveable_item_thumper"
+
+	"inv_name"					"MAG Launcher"
+	"inv_weapon"				"weapon_thumper"
+	"inv_ammo_grenades"			"1"
+	"inv_item"					"5"
+	"icon"						"guis/assets/hud/wpn_2"
+
+	"weapon_scriptobject"		"weapon_thumper"
+	"def_projectile"			"projectile_grenade_thumper"
+	"ammoType"					"ammo_grenades"
+	"ammoRequired"				"1"
+	"clipSize"					"1"
+	"lowAmmo"					"0"
+	"mtr_flashShader"			"muzzleflash"
+	"flashColor"				"0.1 0.3 1"
+	"flashRadius"				"120"
+	"silent_fire"				"0"
+	"recoilTime"				"325"
+	"recoilAngles"				"-1 0 0"
+
+	"weaponAngleOffsetAverages" "15"
+	"weaponAngleOffsetScale" 	".40"
+	"weaponAngleOffsetMax"		"20"
+	"weaponOffsetTime"			"500"
+	"weaponOffsetScale"			"0.005"
+
+	"hide_time"					"0.3"								// time to hide weapon when talking to npcs or looking at guis
+	"hide_distance"				"-15"								// distance to offset weapon when talking to npcs or looking at guis
+
+	"smoke_muzzle"				"shotgunmuzzlesmoke.prt"
+	"def_ejectBrass"			"debris_shotgunbrass"
+	"ejectBrassDelay"			"650"
+
+	"snd_acquire"				"sound_weapon_acquire"
+	"snd_respawn"				"sound_weapon_respawn"
+	"snd_empty"					"player_shotgun_empty"
+	"skin_invisible"			"skins/shotgun_invis"
+	
+	"spread"					"2"
+}
+
+entityDef moveable_item_thumper {
+	"inherit"					"weapon_shotgun_classic"
+	"spawnclass"				"idMoveableItem"
+	"model"						"models/weapons/shotgun/w_shotgun2.lwo"
+	"density"					"0.05"
+	"friction"					"0.2"
+	"bouncyness"				"0"
+}
+
+model worldmodel_thumper {
+	mesh						models/md5/weapons/thumper_world/worldthumper.md5mesh
+
+	anim raise					models/md5/weapons/shotgun_world/shotgun_idle.md5anim
+	anim idle 					models/md5/weapons/shotgun_world/shotgun_idle.md5anim
+	anim fire1 					models/md5/weapons/shotgun_world/shotgun_fire1.md5anim
+	anim reload 				models/md5/weapons/shotgun_world/shotgun_idle.md5anim
+	anim putaway				models/md5/weapons/shotgun_world/shotgun_idle.md5anim
+}
+
+entityDef projectile_grenade_thumper {
+	"spawnclass"				"idProjectile"
+	"mins"						"-3 -3 0"
+	"maxs"						"3 3 11"
+	"cylinder"					"6"
+	"model" 					"models/weapons/grenades/grenades_world.lwo"
+	"offsetModel"				"0 0 0"
+
+	"def_damage"				"damage_grenadeDirect"
+	"def_splash_damage"			"damage_grenadeSplash"
+								
+	"launchFromBarrel"			"1"
+	"health"					"0"					// amount of damage projectile can take if damaged (0 means it can't be destroyed)
+	"velocity"					"300 0 300"
+	"angular_velocity"			"0 0 10"			// how the projectile is rotating when it leaves the gun
+	"thrust"					"0"					// the rate of acceleration (always in the direction of the projectiles model)
+	"thrust_start"				"0"					// when to start accelerating
+	"thrust_end"				"0"					// when to stop accelerating
+	"linear_friction"			"0.8"
+	"angular_friction"			"0.7"
+	"contact_friction"			"0.8"
+	"bounce"					"0.6"				// how much speed a projectile retains when it bounces off of objects (coefficient of restitution).  0 means no bounce.
+	"mass"						"10"
+	"gravity"					"1066"				// how much gravity affects the trajectory.  gravity direction is same as the entity that fired it.
+	"fuse"						"3"					// how long before the projectile is removed or self-detonates.  Use 0 for beam weapons (velocity == distance).
+						
+	"detonate_on_fuse"			"1"					// whether projectile should detonate when it's fuse runs out
+	"detonate_on_death"			"0"					// whether projectile should detonate when it's "killed" (health runs out)
+	"detonate_on_world"			"0"					// whether projectile should detonate when it hits an obstacle
+	"detonate_on_actor"			"1"					// whether projectile should detonate when it hits a character in the game
+	"detonate_on_trigger"		"1"					// whether projectile should detonate when triggered by a character in the game
+								
+	"impact_damage_effect"		"1"					// whether projectile causes blood splats from characters that bleed
+	"impact_gib"				"1"					// whether projectile can gib a character or not (for example: bullets don't gib, but rockets do)
+
+	"mtr_detonate"				"textures/decals/ballburn01"
+	"decal_size"				"300" 
+
+	"model_detonate"			"grenadeExplosion.prt"			// parametric particles -- temp
+
+	"smoke_fly"					"grenadetrail.prt"			// particle effect while in the air
+	"smoke_detonate"			""								// particle effect when detonates
+	"smoke_residue"				""								// particle effect while in the air
+	"smoke_fuse"				""
+	"smoke_bounce"				"bulletricochet.prt"
+
+	"debris_count"				"6"
+	"def_debris"				"debris_largeshrapnel"
+	"def_shrapnel"				"debris_shrapnel"
+
+	"mtr_light_shader"			"lights/grenadeglow"
+	"light_color"				"0.6, 0.2, 0.1"
+	"light_radius"				"80"
+	"light_offset"				"0 0 0"
+
+	"mtr_explode_light_shader"	"muzzleflash"
+	"explode_light_color"		"1 0.8 0.4"
+	"explode_light_radius"		"200"
+	"explode_light_fadetime"	"0.25"
+	
+	"detonation_axis"			"0 0 1"
+
+	"snd_impact"				"player_handgrenade_bounce"
+	"snd_bounce"				"player_handgrenade_bounce"
+	"snd_explode"				"rocket_impact"
+	"snd_throw"					"player_handgrenade_throw"	// For precache -- referenced in the script
+
+	"weakpoint_bonus"			"1"					// smolspacer - 1 bonus from headshots + feedback
+}

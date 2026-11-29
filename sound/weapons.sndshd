@@ -1376,3 +1376,59 @@ player_rocket {
 
 }
 
+player_thumper_raise {
+	minDistance	2
+	maxDistance	15
+	volume		0
+
+	sound/weapons/thumper/thumper_raise.wav
+}
+
+player_thumper_fire_discharge {
+	minDistance	5
+	maxDistance	30
+	volume 		0
+
+	sound/weapons/thumper/thumper_fire_discharge.wav
+}
+
+player_thumper_fire_thump {
+	minDistance	5
+	maxDistance	30
+	volume 		0
+	unclamped
+
+	sound/weapons/thumper/thumper_fire_thump.wav
+}
+
+player_thumper_reload_action {
+	minDistance	2
+	maxDistance	15
+	volume		0
+
+	sound/weapons/thumper/thumper_reload_action.wav
+}
+
+player_thumper_reload_tube_pop {
+	minDistance	2
+	maxDistance	15
+	volume		0
+
+	sound/weapons/thumper/thumper_reload_tube_pop.wav
+}
+
+player_thumper_reload_grenade_click {
+	minDistance	2
+	maxDistance	15
+	volume		0
+
+	sound/weapons/thumper/thumper_reload_grenade_click.wav
+}
+
+player_thumper_reload_tube {
+	minDistance	2
+	maxDistance	15
+	volume		0
+	
+	sound/weapons/thumper/thumper_reload_tube_load.wav
+}
