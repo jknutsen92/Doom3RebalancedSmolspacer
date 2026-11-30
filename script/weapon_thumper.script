@@ -13,6 +13,8 @@ weapon_thumper.script
 #define THUMPER_IDLE_TO_FIRE		4
 #define THUMPER_RAISE_TO_IDLE		4
 #define THUMPER_FIRE_TO_IDLE		4
+#define THUMPER_RELOAD_TO_LOWER		12
+#define THUMPER_RELOAD_TO_SWITCH	4
 #define THUMPER_IDLE_TO_RELOAD		4
 #define THUMPER_IDLE_TO_NOAMMO		4
 #define THUMPER_IDLE_TO_SWITCH		4
@@ -113,9 +115,12 @@ void weapon_thumper::Launch() {
 void weapon_thumper::Reload() {
 	weaponReloading();
 	playAnim(ANIMCHANNEL_ALL, "reload");
-	while (!animDone(ANIMCHANNEL_ALL, 0)) {
-		if (WEAPON_LOWERWEAPON || WEAPON_RELOAD) {
-			break;
+	while (!animDone(ANIMCHANNEL_ALL, THUMPER_RELOAD_TO_LOWER)) {
+		if (WEAPON_LOWERWEAPON) {
+			weaponState("Lower", THUMPER_RELOAD_TO_LOWER);
+		}
+		if (WEAPON_RELOAD) {
+			weaponState("Switch", THUMPER_RELOAD_TO_SWITCH);
 		}
 		waitFrame();
 	}

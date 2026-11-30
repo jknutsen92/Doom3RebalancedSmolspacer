@@ -77,8 +77,6 @@ entityDef weapon_thumper {
 	"hide_distance"				"-15"								// distance to offset weapon when talking to npcs or looking at guis
 
 	"smoke_muzzle"				"shotgunmuzzlesmoke.prt"
-	"def_ejectBrass"			"debris_shotgunbrass"
-	"ejectBrassDelay"			"650"
 
 	"snd_acquire"				"sound_weapon_acquire"
 	"snd_respawn"				"sound_weapon_respawn"
@@ -120,7 +118,7 @@ entityDef projectile_grenade_thumper {
 								
 	"launchFromBarrel"			"1"
 	"health"					"0"					// amount of damage projectile can take if damaged (0 means it can't be destroyed)
-	"velocity"					"300 0 1000"
+	"velocity"					"1200 0 0"
 	"angular_velocity"			"0 0 10"			// how the projectile is rotating when it leaves the gun
 	"thrust"					"0"					// the rate of acceleration (always in the direction of the projectiles model)
 	"thrust_start"				"0"					// when to start accelerating
