@@ -710,38 +710,67 @@ windowDef Desktop {
                 bordersize      2
                 bordercolor     GRENADES_COLOR
                 backcolor       NEUTRAL_BAR_BACKGROUND
-                visible         0
+
+                onEvent {
+                    if ("gui::player_thumper_posession" == 1) {
+                        set "visible" "1";
+                    }
+                    else {
+                        set "visible" "0";
+                    }
+                } 
 
                 windowDef weaponIcon {
                     rect            WEAP_ICON_POS_X, WEAP_ICON_POS_Y, WEAP_ICON_WIDTH, WEAP_ICON_HEIGHT
-                    // matcolor        GRENADES_COLOR
+                    background      "guis/assets/hud/icons/shotgunw"
+                    matcolor        GRENADES_COLOR
                 }
 
                 windowDef thumperClipFill {
-                    rect            WEAP_FILL_POS_X, WEAP_FILL_POS_Y, WEAP_FILL_WIDTH, WEAP_FILL_HEIGHT
+                    rect            WEAP_FILL_POS_X, WEAP_FILL_POS_Y, WEAP_FILL_WIDTH * "gui::player_thumper_clip_ratio", WEAP_FILL_HEIGHT
+
+                    onEvent {
+                        if ("gui::player_thumper_clip_ratio" >= LOW_RATIO) {
+                            set "backcolor" "$desktop::fullcolor" ;
+                        }
+                        else if ("gui::player_thumper_clip_ratio" > CRIT_RATIO && "gui::player_thumper_clip_ratio" < LOW_RATIO) {
+                            set "backcolor" "$desktop::lowcolor" ;
+                        }
+                        else if ("gui::player_thumper_clip_ratio" <= CRIT_RATIO) {
+                            set "backcolor" "$desktop::critcolor" ;
+                        }
+                    }
                 }
 
                 windowDef thumperClipEmpty {
                     rect            WEAP_FILL_POS_X, WEAP_FILL_POS_Y, WEAP_FILL_WIDTH, WEAP_FILL_HEIGHT
                     backcolor       CRIT_COLOR
 
-                    // onEvent {
-                    //     if ("gui::player_thumper_clip" == 0) {
-                    //         set "visible" "1";
-                    //     }
-                    //     else {
-                    //         set "visible" "0";
-                    //     }
-                        
-                    // }
+                    onEvent {
+                        if ("gui::player_thumper_clip" == 0) {
+                            set "visible" "1";
+                        }
+                        else {
+                            set "visible" "0";
+                        }
+                    }
                 }
 
                 windowDef thumperClipCount {
                     rect            WEAP_CLIP_COUNT_POS_X, WEAP_CLIP_COUNT_POS_Y, WEAP_CLIP_COUNT_WIDTH, WEAP_CLIP_COUNT_HEIGHT
-                    text            "1"
+                    text            "gui::player_thumper_clip"
                     forecolor       GRENADES_COLOR
                     textscale       WEAP_CLIP_COUNT_TEXTSCALE
                     textalign       2
+
+                    onEvent {
+                        if ("gui::player_thumper_clip" < 0) {
+                            set "visible" "0";
+                        }
+                        else {
+                            set "visible" "1";
+                        }
+                    }
                 }
             }
 

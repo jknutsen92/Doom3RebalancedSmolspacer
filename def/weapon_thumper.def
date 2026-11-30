@@ -22,11 +22,11 @@ model viewmodel_thumper {
 	}
 
 	anim reload					models/md5/weapons/thumper_view/reload.md5anim {
-		frame 17				sound_weapon		player_thumper_reload_action
-		frame 22				sound_voice			player_thumper_reload_tube_pop
-		frame 62				sound_weapon		player_thumper_reload_tube
-		frame 64				sound_voice			player_thumper_reload_grenade_click
-		frame 72				sound_weapon		player_thumper_reload_action
+		frame 16				sound_weapon		player_thumper_reload_action
+		frame 19				sound_voice			player_thumper_reload_tube_pop
+		frame 43				sound_weapon		player_thumper_reload_tube
+		frame 46				sound_voice			player_thumper_reload_grenade_click
+		frame 53				sound_weapon		player_thumper_reload_action
 	}
 
 	anim putaway				models/md5/weapons/thumper_view/lower.md5anim
@@ -118,7 +118,7 @@ entityDef projectile_grenade_thumper {
 								
 	"launchFromBarrel"			"1"
 	"health"					"0"					// amount of damage projectile can take if damaged (0 means it can't be destroyed)
-	"velocity"					"1200 0 0"
+	"velocity"					"900 0 0"
 	"angular_velocity"			"0 0 10"			// how the projectile is rotating when it leaves the gun
 	"thrust"					"0"					// the rate of acceleration (always in the direction of the projectiles model)
 	"thrust_start"				"0"					// when to start accelerating
