@@ -1,0 +1,8 @@
+textures/mapobjects/target_sillouette {
+    noSelfShadow
+    twoSided
+    forceOverlays
+    solid
+    cardboard
+    diffusemap      textures/object/target_sillouette.tga  
+}
