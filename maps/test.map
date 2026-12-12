@@ -291,6 +291,18 @@ patchDef2
 )
 }
 }
+// primitive 25
+{
+brushDef3
+{
+( 0 0 1 -86 ) ( ( 0.03125 0 -0.4843750000000018 ) ( 0 0.03125000000000003 0.2265625000000018 ) ) "models/mapobjects/biocrate/biocrate" 0 0 0
+( 0 1 0 -14 ) ( ( 0.03124999999999997 0 -0.2265625 ) ( 0 0.03125 0.03125 ) ) "models/mapobjects/biocrate/biocrate" 0 0 0
+( 1 0 0 585 ) ( ( 0.03125000000000001 0 -0.484375 ) ( 0 0.03125000000000001 0.03125000000000067 ) ) "models/mapobjects/biocrate/biocrate" 0 0 0
+( 0 0 -1 16 ) ( ( 0.03125 0 -0.4843750000000018 ) ( 0 0.03124999999999994 0.7734375000000124 ) ) "models/mapobjects/biocrate/biocrate" 0 0 0
+( 0 -1 0 -34 ) ( ( 0.03125 0 -0.7734374999999822 ) ( 0 0.03124999999999999 1.03125 ) ) "models/mapobjects/biocrate/biocrate" 0 0 0
+( -1 0 0 -660 ) ( ( 0.03125 0 -0.5156249999999999 ) ( 0 0.03125 0.03125000000000022 ) ) "models/mapobjects/biocrate/biocrate" 0 0 0
+}
+}
 }
 // entity 1
 {
@@ -498,24 +510,4 @@ patchDef2
 "light_up" "0 360 0"
 "origin" "-581.5 -1 219"
 "texture" "lights/biground1"
-}
-// entity 21
-{
-"classname" "path_teleport"
-"name" "path_teleport_1"
-"origin" "-946.75 333.25 16"
-}
-// entity 22
-{
-"classname" "path_teleport"
-"name" "path_teleport_2"
-"angle" "180.000000"
-"origin" "686.5 -328.25 16"
-}
-// entity 23
-{
-"classname" "monster_demon_trite_small"
-"name" "monster_demon_trite_small_1"
-"origin" "-128 -16 16.3103"
-"rotation" "1 0 0 0 1 0 0 0 1"
 }

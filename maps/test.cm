@@ -1,9 +1,9 @@
 CM "1.00"
 
-2041792801
+4190112033
 
 collisionModel "worldMap" {
-	vertices { /* numVertices = */ 190
+	vertices { /* numVertices = */ 198
 	/* 0 */ ( 752 400 272 )
 	/* 1 */ ( -1012 400 272 )
 	/* 2 */ ( -1012 -400 272 )
@@ -194,8 +194,16 @@ collisionModel "worldMap" {
 	/* 187 */ ( 354.5 33.75 255.75 )
 	/* 188 */ ( 354.5 -35.25 255.75 )
 	/* 189 */ ( 285.5 -35.25 255.75 )
+	/* 190 */ ( -585 14 86 )
+	/* 191 */ ( -660 14 86 )
+	/* 192 */ ( -660 -34 86 )
+	/* 193 */ ( -585 -34 86 )
+	/* 194 */ ( -585 14 16 )
+	/* 195 */ ( -660 14 16 )
+	/* 196 */ ( -585 -34 16 )
+	/* 197 */ ( -660 -34 16 )
 	}
-	edges { /* numEdges = */ 284
+	edges { /* numEdges = */ 296
 	/* 0 */ ( 0 0 ) 0 0
 	/* 1 */ ( 0 1 ) 0 2
 	/* 2 */ ( 1 2 ) 0 2
@@ -480,6 +488,18 @@ collisionModel "worldMap" {
 	/* 281 */ ( 187 188 ) 0 1
 	/* 282 */ ( 188 189 ) 0 1
 	/* 283 */ ( 189 186 ) 0 1
+	/* 284 */ ( 190 191 ) 0 2
+	/* 285 */ ( 191 192 ) 0 2
+	/* 286 */ ( 192 193 ) 0 2
+	/* 287 */ ( 193 190 ) 0 2
+	/* 288 */ ( 190 194 ) 0 2
+	/* 289 */ ( 194 195 ) 1 1
+	/* 290 */ ( 195 191 ) 0 2
+	/* 291 */ ( 196 194 ) 1 1
+	/* 292 */ ( 193 196 ) 0 2
+	/* 293 */ ( 197 196 ) 1 1
+	/* 294 */ ( 192 197 ) 0 2
+	/* 295 */ ( 195 197 ) 1 1
 	}
 	nodes {
 	( 0 -72 )
@@ -514,7 +534,7 @@ collisionModel "worldMap" {
 	( -1 0 )
 	( -1 0 )
 	( -1 0 )
-	( 0 -739 )
+	( 0 -585 )
 	( 1 382.9999694824 )
 	( 0 -197 )
 	( 2 48.0000076294 )
@@ -530,17 +550,33 @@ collisionModel "worldMap" {
 	( -1 0 )
 	( -1 0 )
 	( -1 0 )
-	( 1 -63.5 )
-	( 1 64.5 )
-	( 1 382.9999694824 )
+	( 1 14 )
 	( 0 -867 )
+	( 1 382.9999694824 )
+	( 0 -739 )
+	( -1 0 )
 	( 2 48.0000076294 )
 	( 2 225 )
 	( -1 0 )
 	( -1 0 )
 	( -1 0 )
 	( -1 0 )
+	( 1 64.5 )
 	( -1 0 )
+	( 2 48.0002784729 )
+	( 2 224.9998474121 )
+	( -1 0 )
+	( -1 0 )
+	( -1 0 )
+	( 0 -745 )
+	( 1 -34 )
+	( 2 86 )
+	( -1 0 )
+	( 0 -660 )
+	( -1 0 )
+	( -1 0 )
+	( -1 0 )
+	( 1 -63.5 )
 	( 2 48.0002784729 )
 	( 2 224.9998474121 )
 	( -1 0 )
@@ -554,7 +590,7 @@ collisionModel "worldMap" {
 	( -1 0 )
 	( -1 0 )
 	}
-	polygons /* polygonMemory = */ 8080 {
+	polygons /* polygonMemory = */ 8460 {
 	4 ( -23 -21 -15 -24 ) ( 0 -1 0 ) -400 ( -1012 400 16 ) ( 752 400 256 ) "textures/base_wall/gotbwall4b"
 	4 ( -13 17 18 19 ) ( 0 1 0 ) 416 ( -1012 416 16 ) ( 752 416 256 ) "textures/base_wall/gotbwall4b"
 	3 ( -267 269 270 ) ( 1 0 0 ) 604 ( 604 383.4999694824 225 ) ( 604 399 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
@@ -618,8 +654,6 @@ collisionModel "worldMap" {
 	3 ( 77 78 79 ) ( 1 0 0 ) -72 ( -72 -402 225.0000305176 ) ( -72 -386 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 218 219 220 ) ( -1 0 0 ) 197 ( -197 383.5 225 ) ( -197 399 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 233 234 -231 ) ( -1 0 0 ) 197 ( -197 382.9999694824 16 ) ( -197 399 48 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
-	3 ( -258 260 261 ) ( 1 0 0 ) -739 ( -739 383.4999694824 225 ) ( -739 399 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
-	3 ( 236 237 238 ) ( 1 0 0 ) -739 ( -739 383 16 ) ( -739 399 48.0000076294 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 276 277 278 279 ) ( 0 0 -1 ) -255.75 ( -158 -35.25 255.75 ) ( -89 33.75 255.75 ) "textures/base_floor/stetile4rlight"
 	4 ( 86 87 88 89 ) ( 0 0.8944271803 -0.4472135901 ) -460.182800293 ( -200 -400 229 ) ( -72 -386.5 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 83 84 85 ) ( -1 0 0 ) 200 ( -200 -402 225 ) ( -200 -386 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
@@ -628,43 +662,50 @@ collisionModel "worldMap" {
 	4 ( 100 -96 101 -98 ) ( 0 0.8944270015 0.4472140074 ) -338.0933837891 ( -200 -400 16 ) ( -72 -386 43.9999656677 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 94 95 96 ) ( -1 0 0 ) 200 ( -200 -400 16 ) ( -200 -386 44.0000076294 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 90 91 92 93 ) ( 0 0 -1 ) -16 ( -200 -402 16 ) ( -72 -400 16 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	4 ( 291 -288 -287 292 ) ( 1 0 0 ) -585 ( -585 -34 16 ) ( -585 14 86 ) "models/mapobjects/biocrate/biocrate"
 	4 ( 272 273 274 275 ) ( 0 0 -1 ) -255.75 ( -616 -35.25 255.75 ) ( -547 33.75 255.75 ) "textures/base_floor/stetile4rlight"
+	3 ( -258 260 261 ) ( 1 0 0 ) -739 ( -739 383.4999694824 225 ) ( -739 399 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	3 ( 236 237 238 ) ( 1 0 0 ) -739 ( -739 383 16 ) ( -739 399 48.0000076294 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( -255 -259 -261 262 ) ( 0 -0.8944270015 -0.4472140074 ) -457.4995117188 ( -867 383.5 225.0000305176 ) ( -739 399 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( -254 257 258 259 ) ( 0 1 0 ) 399 ( -867 399 225 ) ( -739 399 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 254 255 256 ) ( -1 0 0 ) 867 ( -867 383.5 225 ) ( -867 399 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 244 -238 -241 -243 ) ( 0 -0.8944270015 0.4472140074 ) -335.4100952148 ( -867 383 16 ) ( -739 399 47.999961853 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 242 243 -240 ) ( -1 0 0 ) 867 ( -867 382.9999694824 16 ) ( -867 399 48 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 239 240 241 -237 ) ( 0 1 0 ) 399 ( -867 399 16 ) ( -739 399 48.0000076294 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	4 ( -284 288 289 290 ) ( 0 1 0 ) 14 ( -660 14 16 ) ( -585 14 86 ) "models/mapobjects/biocrate/biocrate"
 	4 ( -70 -67 -64 -71 ) ( 1 0 0 ) -1012 ( -1012 -400 16 ) ( -1012 400 256 ) "textures/base_wall/gotbwall4b"
 	4 ( -62 -66 -69 -72 ) ( -1 0 0 ) 1028 ( -1028 -400 16 ) ( -1028 400 256 ) "textures/base_wall/gotbwall4b"
+	3 ( 211 212 213 ) ( 0 1 0 ) 64.5 ( -1013.5 64.5 225 ) ( -997.4998779297 64.5 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	3 ( 193 194 195 ) ( 0 1 0 ) 64.5 ( -1012 64.5 16 ) ( -997.5 64.5 45.00025177 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 68 69 -65 70 ) ( 0 0 -1 ) -16 ( -1028 -400 16 ) ( -1012 400 16 ) "textures/base_wall/gotbwall4b"
 	4 ( 65 66 -61 67 ) ( 0 1 0 ) 400 ( -1028 400 16 ) ( -1012 400 256 ) "textures/base_wall/gotbwall4b"
 	4 ( 61 62 63 64 ) ( 0 0 1 ) 256 ( -1028 -400 256 ) ( -1012 400 256 ) "textures/base_wall/gotbwall4b"
 	4 ( -39 -45 -47 48 ) ( -1 0 0 ) 1012 ( -1012 -400 0 ) ( -1012 400 16 ) "textures/base_floor/diafloor"
 	4 ( -14 -19 -22 24 ) ( -1 0 0 ) 1012 ( -1012 400 16 ) ( -1012 416 256 ) "textures/base_wall/gotbwall4b"
 	4 ( -10 -2 -5 12 ) ( -1 0 0 ) 1012 ( -1012 -400 256 ) ( -1012 400 272 ) "textures/base_floor/ghoceiling3"
-	3 ( 211 212 213 ) ( 0 1 0 ) 64.5 ( -1013.5 64.5 225 ) ( -997.4998779297 64.5 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
-	3 ( 193 194 195 ) ( 0 1 0 ) 64.5 ( -1012 64.5 16 ) ( -997.5 64.5 45.00025177 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 214 215 216 217 ) ( 0.8944270015 0 -0.4472140074 ) -1007.1248779297 ( -1012 -63.5 228.0078430176 ) ( -998.00390625 64.5 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 208 -202 209 210 ) ( -1 0 0 ) 1013.5 ( -1013.5 -63.5 256 ) ( -1013.5 64.5 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
-	3 ( 205 206 207 ) ( 0 -1 0 ) 63.5 ( -1013.5 -63.5 224.9998474121 ) ( -997.5 -63.5 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 201 202 203 204 ) ( 0 0 1 ) 257 ( -1013.5 -63.5 257 ) ( -1012 64.5 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 199 -195 200 -197 ) ( 0.8944270015 0 0.4472140074 ) -885.0354003906 ( -1012 -63.5 16 ) ( -997.5 64.5 44.9999656677 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
-	3 ( 196 197 198 ) ( 0 -1 0 ) 63.5 ( -1012 -63.5 16 ) ( -997.4998168945 -63.5 45.0000343323 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 189 190 191 192 ) ( 0 0 -1 ) -16 ( -1013.5 -63.5 16 ) ( -1012 64.5 16 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	4 ( 284 285 286 287 ) ( 0 0 1 ) 86 ( -660 -34 86 ) ( -585 14 86 ) "models/mapobjects/biocrate/biocrate"
+	4 ( -285 -290 295 -294 ) ( -1 0 0 ) 660 ( -660 -34 16 ) ( -660 14 86 ) "models/mapobjects/biocrate/biocrate"
+	4 ( 293 -292 -286 294 ) ( 0 -1 0 ) 34 ( -660 -34 16 ) ( -585 -34 86 ) "models/mapobjects/biocrate/biocrate"
+	3 ( 147 148 149 ) ( 1 0 0 ) -745 ( -745 -402 225 ) ( -745 -386 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	3 ( 121 122 123 ) ( 1 0 0 ) -745 ( -745 -400 16 ) ( -745 -385.9999694824 44.0000076294 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	3 ( 205 206 207 ) ( 0 -1 0 ) 63.5 ( -1013.5 -63.5 224.9998474121 ) ( -997.5 -63.5 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
+	3 ( 196 197 198 ) ( 0 -1 0 ) 63.5 ( -1012 -63.5 16 ) ( -997.4998168945 -63.5 45.0000343323 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 156 157 158 159 ) ( 0 0.8944270015 -0.4472140074 ) -460.182800293 ( -873 -400 229.0000305176 ) ( -745 -386.5 256 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 153 154 155 ) ( -1 0 0 ) 873 ( -873 -402 225 ) ( -873 -385.9999694824 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 150 -144 151 152 ) ( 0 -1 0 ) 402 ( -873 -402 256 ) ( -745 -402 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
-	3 ( 147 148 149 ) ( 1 0 0 ) -745 ( -745 -402 225 ) ( -745 -386 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 143 144 145 146 ) ( 0 0 1 ) 257 ( -873 -402 257 ) ( -745 -400 257 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 124 -120 125 -122 ) ( 0 0.8944270015 0.4472140074 ) -338.0933837891 ( -873 -400 16 ) ( -745 -386 43.9999656677 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
-	3 ( 121 122 123 ) ( 1 0 0 ) -745 ( -745 -400 16 ) ( -745 -385.9999694824 44.0000076294 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	3 ( 118 119 120 ) ( -1 0 0 ) 873 ( -873 -400 16 ) ( -873 -386 44.0000076294 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( 114 115 116 117 ) ( 0 0 -1 ) -16 ( -873 -402 16 ) ( -745 -400 16 ) "textures/base_wall/gotbpanel2light_global_d3dm3"
 	4 ( -68 71 -63 72 ) ( 0 -1 0 ) 400 ( -1028 -400 16 ) ( -1012 -400 256 ) "textures/base_wall/gotbwall4b"
 	4 ( -57 -59 -49 60 ) ( -1 0 0 ) 1012 ( -1012 -416 16 ) ( -1012 -400 256 ) "textures/base_wall/gotbwall4b"
 	}
-	brushes /* brushMemory = */ 2912 {
+	brushes /* brushMemory = */ 3056 {
 	6 {
 		( 0 0 1 ) 256
 		( 0 1 0 ) 416
@@ -811,6 +852,14 @@ collisionModel "worldMap" {
 		( 0 -1 0 ) 63.5
 		( 0.8944270015 0 0.4472140074 ) -885.0354003906
 	} ( -1013.5 -63.5 16 ) ( -997.4998168945 64.5 48.0002784729 ) "solid,opaque"
+	6 {
+		( 0 0 1 ) 86
+		( 0 1 0 ) 14
+		( 1 0 0 ) -585
+		( 0 0 -1 ) -16
+		( 0 -1 0 ) 34
+		( -1 0 0 ) 660
+	} ( -660 -34 16 ) ( -585 14 86 ) "solid,opaque"
 	5 {
 		( 0 0 1 ) 257
 		( 1 0 0 ) -745
