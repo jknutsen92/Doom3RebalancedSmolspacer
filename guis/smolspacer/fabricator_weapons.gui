@@ -1,0 +1,196 @@
+windowDef Desktop {
+    rect        0, 0, 640, 480
+    backcolor   0, 0, 0, 1
+
+    onTime 0 {
+        set "gui::selection" "0";
+        set "gui::state" "0";
+    }
+
+    windowDef PrintSelectionScreen {
+        rect        0, 0, 640, 480
+        backcolor   0, 0, 0, 1
+
+        onEvent {
+            if ("gui::state" == 0) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        windowDef AmmoTypeBullets {
+            rect        0, 0, 640, 80
+
+            windowDef BulletsTitle {
+                rect        2, 0, 632, 80
+                text        "Bullets"
+                textscale   0.5
+                textalign   0
+                forecolor   1, 1, 1, 1
+                bordercolor 1, 1, 1, 1
+                bordersize  1
+                shadow      1
+            }
+
+            onAction {
+                set "gui::selection"            "ammo_bullets_large";
+                set "BulletsTitle::bordercolor" "0 1 0 1";
+                set "BulletsTitle::forecolor"   "0 1 0 1";
+
+                set "ShellsTitle::bordercolor"  "1 1 1 1";
+                set "ShellsTitle::forecolor"    "1 1 1 1";
+
+                set "ClipTitle::bordercolor"    "1 1 1 1";
+                set "ClipTitle::forecolor"      "1 1 1 1";
+
+                set "BeltTitle::bordercolor"    "1 1 1 1";
+                set "BeltTitle::forecolor"      "1 1 1 1";
+            }
+        }
+
+        windowDef AmmoTypeShells {
+            rect        0, 84, 640, 80
+
+            windowDef ShellsTitle {
+                rect        2, 0, 632, 80
+                text        "Shells"
+                textscale   0.5
+                textalign   0
+                forecolor   1, 1, 1, 1
+                bordercolor 1, 1, 1, 1
+                bordersize  1
+                shadow      1
+            }
+
+            onAction {
+                set "gui::selection"            "ammo_shells_large";
+                set "ShellsTitle::bordercolor"  "0 1 0 1";
+                set "ShellsTitle::forecolor"    "0 1 0 1";
+
+                set "BulletsTitle::bordercolor" "1 1 1 1";
+                set "BulletsTitle::forecolor"   "1 1 1 1";
+
+                set "ClipTitle::bordercolor"    "1 1 1 1";
+                set "ClipTitle::forecolor"      "1 1 1 1";
+
+                set "BeltTitle::bordercolor"    "1 1 1 1";
+                set "BeltTitle::forecolor"      "1 1 1 1";
+            }
+        }
+
+        windowDef AmmoTypeClip {
+            rect        0, 168, 640, 80
+
+            windowDef ClipTitle {
+                rect        2, 0, 632, 80
+                text        "Clip"
+                textscale   0.5
+                textalign   0
+                forecolor   1, 1, 1, 1
+                bordercolor 1, 1, 1, 1
+                bordersize  1
+                shadow      1
+            }
+
+            onAction {
+                set "gui::selection"            "ammo_clip_large";
+                set "ClipTitle::bordercolor"    "0 1 0 1";
+                set "ClipTitle::forecolor"      "0 1 0 1";
+
+                set "BeltTitle::bordercolor"    "1 1 1 1";
+                set "BeltTitle::forecolor"      "1 1 1 1";
+
+                set "BulletsTitle::bordercolor" "1 1 1 1";
+                set "BulletsTitle::forecolor"   "1 1 1 1";
+
+                set "ShellsTitle::bordercolor"  "1 1 1 1";
+                set "ShellsTitle::forecolor"    "1 1 1 1";
+            }
+        }
+
+        windowDef AmmoTypeBelt {
+            rect        0, 252, 640, 80
+
+            windowDef BeltTitle {
+                rect        2, 0, 632, 80
+                text        "Belt"
+                textscale   0.5
+                textalign   0
+                forecolor   1, 1, 1, 1
+                bordercolor 1, 1, 1, 1
+                bordersize  1
+                shadow      1
+            }
+
+            onAction {
+                set "gui::selection"            "ammo_belt_small";
+                set "BeltTitle::bordercolor"    "0 1 0 1";
+                set "BeltTitle::forecolor"      "0 1 0 1";
+
+                set "ClipTitle::bordercolor"    "1 1 1 1";
+                set "ClipTitle::forecolor"      "1 1 1 1";
+
+                set "BulletsTitle::bordercolor" "1 1 1 1";
+                set "BulletsTitle::forecolor"   "1 1 1 1";
+
+                set "ShellsTitle::bordercolor"  "1 1 1 1";
+                set "ShellsTitle::forecolor"    "1 1 1 1";
+            }
+        }
+
+        windowDef Debug {
+            rect 12, 400, 160, 80
+            text "gui::selection" 
+        }
+
+        windowDef PrintButton {
+            rect        280, 400, 160, 80
+            text        "Print"
+            textscale   1.2
+
+            onAction {
+                set "selection" "gui::selection";
+                if (selection != 0) {
+                    set "cmd" "runScript map_test::dispense_item";
+                    set "gui::state" "1";
+                }
+                else {
+                    resetTime 0;
+                    set "ErrorWindow::visible" "1";
+                }
+            }
+        }
+
+        windowDef ErrorWindow {
+            rect        240, 240, 240, 120
+            backcolor   1, 1, 1, 1
+            text        "Please select item to fabricate"
+            textscale   0.5
+            forecolor   1, 0, 0, 1
+            visible     0
+
+            onAction {
+                set "visible" "0";
+            }
+        }
+    }
+
+    windowDef PrintingScreen {
+        rect        160, 180, 360, 180
+        text        "Fabricating.."
+        textscale   1.1
+        forecolor   1, 1, 1, 1
+        visible     0
+
+        OnEvent {
+            if ("gui::state" == 1) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+    }
+}
