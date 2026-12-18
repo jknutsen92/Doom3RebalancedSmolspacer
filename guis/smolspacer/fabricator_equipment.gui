@@ -20,12 +20,12 @@ windowDef Desktop {
             }
         }
 
-        windowDef AmmoTypeBullets {
+        windowDef EquipmentTypeArmorSecurity {
             rect        0, 0, 640, 80
 
-            windowDef BulletsTitle {
+            windowDef ArmorSecurityTitle {
                 rect        2, 0, 632, 80
-                text        "Bullets"
+                text        "Security Armor"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -35,27 +35,27 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_bullets_large";
-                set "BulletsTitle::bordercolor" "0 1 0 1";
-                set "BulletsTitle::forecolor"   "0 1 0 1";
+                set "gui::selection"                    "item_armor_security";
+                set "ArmorSecurityTitle::bordercolor"   "0 1 0 1";
+                set "ArmorSecurityTitle::forecolor"     "0 1 0 1";
 
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
+                set "ArmorShardTitle::bordercolor"      "1 1 1 1";
+                set "ArmorShardTitle::forecolor"        "1 1 1 1";
 
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
+                set "MedkitTitle::bordercolor"          "1 1 1 1";
+                set "MedkitTitle::forecolor"            "1 1 1 1";
 
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "StimTitle::bordercolor"            "1 1 1 1";
+                set "StimTitle::forecolor"              "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeShells {
+        windowDef EquipmentTypeArmorShard {
             rect        0, 84, 640, 80
 
-            windowDef ShellsTitle {
+            windowDef ArmorShardTitle {
                 rect        2, 0, 632, 80
-                text        "Shells"
+                text        "Armor Shard"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -65,27 +65,27 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_shells_large";
-                set "ShellsTitle::bordercolor"  "0 1 0 1";
-                set "ShellsTitle::forecolor"    "0 1 0 1";
+                set "gui::selection"                    "item_armor_shard";
+                set "ArmorShardTitle::bordercolor"      "0 1 0 1";
+                set "ArmorShardTitle::forecolor"        "0 1 0 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
+                set "ArmorSecurityTitle::bordercolor"   "1 1 1 1";
+                set "ArmorSecurityTitle::forecolor"     "1 1 1 1";
 
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
+                set "MedkitTitle::bordercolor"          "1 1 1 1";
+                set "MedkitTitle::forecolor"            "1 1 1 1";
 
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "StimTitle::bordercolor"            "1 1 1 1";
+                set "StimTitle::forecolor"              "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeClip {
+        windowDef EquipmentTypeMedkit {
             rect        0, 168, 640, 80
 
-            windowDef ClipTitle {
+            windowDef MedkitTitle {
                 rect        2, 0, 632, 80
-                text        "Clip"
+                text        "Medkit"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -95,27 +95,27 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_clip_large";
-                set "ClipTitle::bordercolor"    "0 1 0 1";
-                set "ClipTitle::forecolor"      "0 1 0 1";
+                set "gui::selection"                    "item_medkit_small";
+                set "MedkitTitle::bordercolor"          "0 1 0 1";
+                set "MedkitTitle::forecolor"            "0 1 0 1";
 
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "ArmorShardTitle::bordercolor"      "1 1 1 1";
+                set "ArmorShardTitle::forecolor"        "1 1 1 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
+                set "ArmorSecurityTitle::bordercolor"   "1 1 1 1";
+                set "ArmorSecurityTitle::forecolor"     "1 1 1 1";
 
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
+                set "StimTitle::bordercolor"            "1 1 1 1";
+                set "StimTitle::forecolor"              "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeBelt {
+        windowDef EquipmentTypeStim {
             rect        0, 252, 640, 80
 
-            windowDef BeltTitle {
+            windowDef StimTitle {
                 rect        2, 0, 632, 80
-                text        "Belt"
+                text        "Adrenal Stim"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -125,18 +125,18 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_belt_small";
-                set "BeltTitle::bordercolor"    "0 1 0 1";
-                set "BeltTitle::forecolor"      "0 1 0 1";
+                set "gui::selection"                    "powerup_adrenaline";
+                set "StimTitle::bordercolor"            "0 1 0 1";
+                set "StimTitle::forecolor"              "0 1 0 1";
 
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
+                set "MedkitTitle::bordercolor"          "1 1 1 1";
+                set "MedkitTitle::forecolor"            "1 1 1 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
+                set "ArmorShardTitle::bordercolor"      "1 1 1 1";
+                set "ArmorShardTitle::forecolor"        "1 1 1 1";
 
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
+                set "ArmorSecurityTitle::bordercolor"   "1 1 1 1";
+                set "ArmorSecurityTitle::forecolor"     "1 1 1 1";
             }
         }
 

@@ -20,12 +20,12 @@ windowDef Desktop {
             }
         }
 
-        windowDef AmmoTypeBullets {
+        windowDef AmmoTypeGrenades {
             rect        0, 0, 640, 80
 
-            windowDef BulletsTitle {
+            windowDef GrenadesTitle {
                 rect        2, 0, 632, 80
-                text        "Bullets"
+                text        "Grenades"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -35,27 +35,24 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_bullets_large";
-                set "BulletsTitle::bordercolor" "0 1 0 1";
-                set "BulletsTitle::forecolor"   "0 1 0 1";
+                set "gui::selection"            "weapon_handgrenade";
+                set "GrenadesTitle::bordercolor" "0 1 0 1";
+                set "GrenadesTitle::forecolor"   "0 1 0 1";
 
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
-
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
-
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "RocketsTitle::bordercolor"  "1 1 1 1";
+                set "RocketsTitle::forecolor"    "1 1 1 1";
+                
+                set "FuelTitle::bordercolor"    "1 1 1 1";
+                set "FuelTitle::forecolor"      "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeShells {
+        windowDef AmmoTypeRockets {
             rect        0, 84, 640, 80
 
-            windowDef ShellsTitle {
+            windowDef RocketsTitle {
                 rect        2, 0, 632, 80
-                text        "Shells"
+                text        "Rockets"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -65,27 +62,24 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_shells_large";
-                set "ShellsTitle::bordercolor"  "0 1 0 1";
-                set "ShellsTitle::forecolor"    "0 1 0 1";
+                set "gui::selection"            "ammo_rockets_large";
+                set "RocketsTitle::bordercolor"  "0 1 0 1";
+                set "RocketsTitle::forecolor"    "0 1 0 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
+                set "GrenadesTitle::bordercolor" "1 1 1 1";
+                set "GrenadesTitle::forecolor"   "1 1 1 1";
 
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
-
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "FuelTitle::bordercolor"    "1 1 1 1";
+                set "FuelTitle::forecolor"      "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeClip {
+        windowDef AmmoTypeFuel {
             rect        0, 168, 640, 80
 
-            windowDef ClipTitle {
+            windowDef FuelTitle {
                 rect        2, 0, 632, 80
-                text        "Clip"
+                text        "Fuel"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -95,48 +89,15 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_clip_large";
-                set "ClipTitle::bordercolor"    "0 1 0 1";
-                set "ClipTitle::forecolor"      "0 1 0 1";
+                set "gui::selection"            "ammo_fuel_small";
+                set "FuelTitle::bordercolor"    "0 1 0 1";
+                set "FuelTitle::forecolor"      "0 1 0 1";
 
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "GrenadesTitle::bordercolor" "1 1 1 1";
+                set "GrenadesTitle::forecolor"   "1 1 1 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
-
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
-            }
-        }
-
-        windowDef AmmoTypeBelt {
-            rect        0, 252, 640, 80
-
-            windowDef BeltTitle {
-                rect        2, 0, 632, 80
-                text        "Belt"
-                textscale   0.5
-                textalign   0
-                forecolor   1, 1, 1, 1
-                bordercolor 1, 1, 1, 1
-                bordersize  1
-                shadow      1
-            }
-
-            onAction {
-                set "gui::selection"            "ammo_belt_small";
-                set "BeltTitle::bordercolor"    "0 1 0 1";
-                set "BeltTitle::forecolor"      "0 1 0 1";
-
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
-
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
-
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
+                set "RocketsTitle::bordercolor"  "1 1 1 1";
+                set "RocketsTitle::forecolor"    "1 1 1 1";
             }
         }
 
@@ -153,7 +114,7 @@ windowDef Desktop {
             onAction {
                 set "selection" "gui::selection";
                 if (selection != 0) {
-                    set "cmd" "runScript map_test::dispense_item";
+                    set "cmd" "runScript map_test::dispense_explosives";
                     set "gui::state" "1";
                 }
                 else {

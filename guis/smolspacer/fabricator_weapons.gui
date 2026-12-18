@@ -20,12 +20,12 @@ windowDef Desktop {
             }
         }
 
-        windowDef AmmoTypeBullets {
+        windowDef WeaponTypePistol {
             rect        0, 0, 640, 80
 
-            windowDef BulletsTitle {
+            windowDef PistolTitle {
                 rect        2, 0, 632, 80
-                text        "Bullets"
+                text        "Pistol"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -35,27 +35,27 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_bullets_large";
-                set "BulletsTitle::bordercolor" "0 1 0 1";
-                set "BulletsTitle::forecolor"   "0 1 0 1";
+                set "gui::selection"                "weapon_pistol";
+                set "PistolTitle::bordercolor"      "0 1 0 1";
+                set "PistolTitle::forecolor"        "0 1 0 1";
 
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
+                set "ShotgunTitle::bordercolor"     "1 1 1 1";
+                set "ShotgunTitle::forecolor"       "1 1 1 1";
 
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
+                set "MachinegunTitle::bordercolor"  "1 1 1 1";
+                set "MachinegunTitle::forecolor"    "1 1 1 1";
 
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "ChaingunTitle::bordercolor"    "1 1 1 1";
+                set "ChaingunTitle::forecolor"      "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeShells {
+        windowDef WeaponTypeShotgun {
             rect        0, 84, 640, 80
 
-            windowDef ShellsTitle {
+            windowDef ShotgunTitle {
                 rect        2, 0, 632, 80
-                text        "Shells"
+                text        "Shotgun"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -65,27 +65,27 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_shells_large";
-                set "ShellsTitle::bordercolor"  "0 1 0 1";
-                set "ShellsTitle::forecolor"    "0 1 0 1";
+                set "gui::selection"                "weapon_shotgun";
+                set "ShotgunTitle::bordercolor"     "0 1 0 1";
+                set "ShotgunTitle::forecolor"       "0 1 0 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
+                set "PistolTitle::bordercolor"      "1 1 1 1";
+                set "PistolTitle::forecolor"        "1 1 1 1";
 
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
+                set "MachinegunTitle::bordercolor"  "1 1 1 1";
+                set "MachinegunTitle::forecolor"    "1 1 1 1";
 
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "ChaingunTitle::bordercolor"    "1 1 1 1";
+                set "ChaingunTitle::forecolor"      "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeClip {
+        windowDef WeaponTypeMachinegun {
             rect        0, 168, 640, 80
 
-            windowDef ClipTitle {
+            windowDef MachinegunTitle {
                 rect        2, 0, 632, 80
-                text        "Clip"
+                text        "Machinegun"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -95,27 +95,27 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_clip_large";
-                set "ClipTitle::bordercolor"    "0 1 0 1";
-                set "ClipTitle::forecolor"      "0 1 0 1";
+                set "gui::selection"                "weapon_machinegun";
+                set "MachinegunTitle::bordercolor"  "0 1 0 1";
+                set "MachinegunTitle::forecolor"    "0 1 0 1";
 
-                set "BeltTitle::bordercolor"    "1 1 1 1";
-                set "BeltTitle::forecolor"      "1 1 1 1";
+                set "ShotgunTitle::bordercolor"     "1 1 1 1";
+                set "ShotgunTitle::forecolor"       "1 1 1 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
+                set "PistolTitle::bordercolor"      "1 1 1 1";
+                set "PistolTitle::forecolor"        "1 1 1 1";
 
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
+                set "ChaingunTitle::bordercolor"    "1 1 1 1";
+                set "ChaingunTitle::forecolor"      "1 1 1 1";
             }
         }
 
-        windowDef AmmoTypeBelt {
+        windowDef WeaponTypeChaingun {
             rect        0, 252, 640, 80
 
-            windowDef BeltTitle {
+            windowDef ChaingunTitle {
                 rect        2, 0, 632, 80
-                text        "Belt"
+                text        "Chaingun"
                 textscale   0.5
                 textalign   0
                 forecolor   1, 1, 1, 1
@@ -125,18 +125,21 @@ windowDef Desktop {
             }
 
             onAction {
-                set "gui::selection"            "ammo_belt_small";
-                set "BeltTitle::bordercolor"    "0 1 0 1";
-                set "BeltTitle::forecolor"      "0 1 0 1";
+                set "gui::selection"            "weapon_chaingun";
+                set "ChaingunTitle::bordercolor"    "0 1 0 1";
+                set "ChaingunTitle::forecolor"      "0 1 0 1";
 
-                set "ClipTitle::bordercolor"    "1 1 1 1";
-                set "ClipTitle::forecolor"      "1 1 1 1";
+                set "MachinegunTitle::bordercolor"  "1 1 1 1";
+                set "MachinegunTitle::forecolor"    "1 1 1 1";
 
-                set "BulletsTitle::bordercolor" "1 1 1 1";
-                set "BulletsTitle::forecolor"   "1 1 1 1";
+                set "ShotgunTitle::bordercolor"     "1 1 1 1";
+                set "ShotgunTitle::forecolor"       "1 1 1 1";
 
-                set "ShellsTitle::bordercolor"  "1 1 1 1";
-                set "ShellsTitle::forecolor"    "1 1 1 1";
+                set "PistolTitle::bordercolor"      "1 1 1 1";
+                set "PistolTitle::forecolor"        "1 1 1 1";
+
+                set "ChaingunTitle::bordercolor"    "1 1 1 1";
+                set "ChaingunTitle::forecolor"      "1 1 1 1";
             }
         }
 
@@ -153,7 +156,7 @@ windowDef Desktop {
             onAction {
                 set "selection" "gui::selection";
                 if (selection != 0) {
-                    set "cmd" "runScript map_test::dispense_item";
+                    set "cmd" "runScript map_test::dispense_weapons";
                     set "gui::state" "1";
                 }
                 else {
