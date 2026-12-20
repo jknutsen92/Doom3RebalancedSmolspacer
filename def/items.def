@@ -187,6 +187,26 @@ entityDef item_keycard_power_core {
 	"snd_acquire"			"guisounds_item"
 }
 
+entityDef item_fabricator_material {
+	"inherit"				"item_default"
+	"editor_color"			".3 .3 1"
+	"editor_mins"			"-16 -16 0"
+	"editor_maxs"			"16 16 32"
+
+	"editor_usage"			"Fabricator Material"
+	"editor_model"			"models/mapobjects/utility/tecknob2/tecknob2.lwo"
+
+	"spawnclass"			"idItem"
+	"model" 				"models/mapobjects/utility/tecknob2/tecknob2.lwo"
+	"size"					"32 32 32"
+	"inv_carry"				"1"
+	"inv_name"				"#str_07249"
+	"inv_id_fabmat"			"1"
+	"inv_item"				"1"
+	"inv_icon"				"guis/assets/common/mlogo.tga"
+	"snd_acquire"			"guisounds_item"
+}
+
 entityDef item_data_linker {
 	"inherit"				"item_default"
 	"editor_color"			".3 .3 1"
