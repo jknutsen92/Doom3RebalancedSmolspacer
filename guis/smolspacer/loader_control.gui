@@ -1,0 +1,154 @@
+windowDef Desktop {
+    rect        0, 0, 640, 480
+    backcolor   0, 0, 0, 1
+
+    onTime 0 {
+        set "gui::state"            "0";
+        set "gui::capsulePresent"   "0";
+    }
+
+    windowDef HatchClosedScreen {
+        rect        0, 0, 640, 480
+        
+        onEvent {
+            if ("gui::state" == 0) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        windowDef TitleOpenHatch {
+            rect        2, 2, 636, 74
+            bordersize  2
+            bordercolor 1, 1, 1, 1
+            textalign   1
+            text        "Fabricator Material Manual Override"
+        }
+
+        windowDef ButtonOpenHatch {
+            rect        240, 200, 240, 180
+            text        "Open Service Hatch"
+
+            onAction {
+                set "cmd"           "runScript map_test::open_hatch";
+                set "gui::state"    "1";
+            }
+        }
+    }
+
+    windowDef HatchOpeningScreen {
+        rect        0, 0, 640, 480
+        
+        onEvent {
+            if ("gui::state" == 1) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        windowDef TitleOpeningHatch {
+            rect        200, 120, 240, 180
+            text        "Opening Hatch.."
+            bordersize  1
+            bordercolor 1, 1, 1, 1
+            textscale   1.1
+        }
+    }
+
+    windowDef HatchOpenScreen {
+        rect        0, 0, 640, 480
+        
+        onEvent {
+            if ("gui::state" == 2) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        windowDef TitleOpenHatch {
+            rect        2, 2, 636, 74
+            bordersize  2
+            bordercolor 1, 1, 1, 1
+            textalign   1
+            text        "Place Material Capsule Into Recepticle"
+        }
+
+        windowDef ButtonOpenHatch {
+            rect        240, 200, 240, 180
+            text        "Accept Capsule"
+
+            onAction {
+                if ("gui::capsulePresent" == 1) {
+                    set "cmd"           "runScript map_test::close_hatch";
+                    set "gui::state"    "3";
+                }
+                else {
+                    set "ErrorWindow::visible"  "1";
+                }
+            }
+        }
+
+        windowDef ErrorWindow {
+            rect        180, 120, 240, 180
+            text        "Capsule Required"
+            forecolor   1, 0, 0, 1
+            bordersize  2
+            bordercolor 1, 0, 0, 1
+            visible     0
+            backcolor   0, 0, 0, 1
+
+            onAction {
+                set "visible"   "0";
+            }
+        }
+    }
+
+    windowDef HatchClosingScreen {
+        rect        0, 0, 640, 480
+        
+        onEvent {
+            if ("gui::state" == 3) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        windowDef TitleOpeningHatch {
+            rect        200, 120, 240, 180
+            text        "Closing Hatch.."
+            bordersize  1
+            bordercolor 1, 1, 1, 1
+            textscale   1.1
+        }
+    }
+
+    windowDef MaterialsAcceptedScreen {
+        rect        0, 0, 640, 480
+        
+        onEvent {
+            if ("gui::state" == 4) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        windowDef TitleOpeningHatch {
+            rect        200, 120, 240, 180
+            text        "Fabricator Materials Accepted"
+            forecolor   0, 1, 0, 1
+            bordersize  1
+            bordercolor 0, 1, 0, 1
+            textscale   1.1
+        }
+    }
+}

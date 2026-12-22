@@ -1,9 +1,0 @@
-windowDef Desktop {
-    rect 0, 0, 640, 480
-
-    onAction {
-        if ("gui::*gui_parm7" == 1) {
-            set "cmd" "runScript map_test::dispense_ammo";
-        }
-    }
-}

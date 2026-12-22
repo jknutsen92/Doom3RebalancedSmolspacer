@@ -1,0 +1,25 @@
+windowDef Desktop {
+    rect        0, 0, 640, 480
+    backcolor   0, 0, 0, 1
+
+    windowDef Title {
+        rect        2, 2, 636, 116
+        text        "Fabricator Material Capacity"
+        forecolor   1, 1, 1, 1
+        bordersize  2
+        bordercolor 1, 1, 1, 1
+        textscale   1.1
+        textalign   1
+    }
+
+    windowDef CapacityCount {
+        rect        180, 120, 240, 180
+        text        "gui::capacity"
+        forecolor   1, 1, 1, 1
+        bordersize  1
+        bordercolor 1, 1, 1, 1
+        textscale   1.5
+        textalign   1
+        textaligny  -15
+    }
+}

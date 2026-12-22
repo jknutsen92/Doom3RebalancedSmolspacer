@@ -1,0 +1,10 @@
+windowDef Desktop {
+    rect        0, 0, 640, 480
+    nocursor    1
+
+    onAction {
+        if ("gui::*gui_parm7" == 1) {
+            set "cmd" "runScript map_test::loader_carriage_place_capsule";
+        }
+    }
+}

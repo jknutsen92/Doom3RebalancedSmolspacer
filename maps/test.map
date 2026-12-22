@@ -415,19 +415,6 @@ brushDef3
 }
 // primitive 35
 {
-patchDef2
-{
-"textures/common/entityGui"
-( 3 3 0 0 0 )
-(
-( ( -449 165.5 66 -2.220446049250313e-16 1 ) ( -449 165.5 76 -1.110223024625157e-16 0.5 ) ( -449 165.5 86 0 -5.551115123125783e-17 ) )
-( ( -437.5 165.5 66 0.5 1 ) ( -437.5 165.5 76 0.5 0.5 ) ( -437.5 165.5 86 0.5 2.775557561562891e-17 ) )
-( ( -426 165.5 66 1 1 ) ( -426 165.5 76 1 0.5 ) ( -426 165.5 86 1 3.608224830031759e-16 ) )
-)
-}
-}
-// primitive 36
-{
 brushDef3
 {
 ( 0 0 1 -281 ) ( ( 0.004807999823242426 -3.989863994746656e-17 -0.8178466558456421 ) ( -5.175371307723775e-18 0.004166999831795692 2.212074041366577 ) ) "textures/base_wall/rib_panel" 0 0 0
@@ -440,7 +427,7 @@ brushDef3
 ( 1 0 0 416 ) ( ( 0.004807999823242426 -3.989863994746656e-17 -0.8178466558456421 ) ( -5.175371307723775e-18 0.004166999831795692 2.212074041366577 ) ) "textures/common/caulk" 0 0 0
 }
 }
-// primitive 37
+// primitive 36
 {
 brushDef3
 {
@@ -454,7 +441,7 @@ brushDef3
 ( 1 0 0 416 ) ( ( 0.008929000236093998 0 -0.169097900390625 ) ( 0 0.003774000098928809 0.06036210060119629 ) ) "black" 0 0 0
 }
 }
-// primitive 38
+// primitive 37
 {
 brushDef3
 {
@@ -466,7 +453,7 @@ brushDef3
 ( 1 0 0 384 ) ( ( 0.004807999823242426 -1.734723475976807e-17 -0.8178466558456421 ) ( 0 0.004166999831795692 254.7879180908203 ) ) "textures/common/caulk" 0 0 0
 }
 }
-// primitive 39
+// primitive 38
 {
 brushDef3
 {
@@ -478,7 +465,7 @@ brushDef3
 ( 1 0 0 384 ) ( ( 0.004807999823242426 -3.989863994746656e-17 -0.8178466558456421 ) ( -5.175371307723775e-18 0.004166999831795692 2.212074041366577 ) ) "textures/common/caulk" 0 0 0
 }
 }
-// primitive 40
+// primitive 39
 {
 brushDef3
 {
@@ -492,7 +479,7 @@ brushDef3
 ( -1 0 0 -384 ) ( ( 0.008929000236093998 0 -0.169097900390625 ) ( 0 0.003774000098928809 0.06036210060119629 ) ) "black" 0 0 0
 }
 }
-// primitive 41
+// primitive 40
 {
 brushDef3
 {
@@ -506,7 +493,7 @@ brushDef3
 ( -1 0 0 -384 ) ( ( 0.004807999823242426 -3.989863994746656e-17 -0.8178466558456421 ) ( -5.175371307723775e-18 0.004166999831795692 2.212074041366577 ) ) "textures/common/caulk" 0 0 0
 }
 }
-// primitive 42
+// primitive 41
 {
 brushDef3
 {
@@ -520,16 +507,16 @@ brushDef3
 ( -1 0 0 -384 ) ( ( 0.004807999823242426 -1.734723475976807e-17 -0.8178466558456421 ) ( 0 0.004166999831795692 254.7879180908203 ) ) "textures/common/caulk" 0 0 0
 }
 }
-// primitive 43
+// primitive 42
 {
 brushDef3
 {
 ( 0 0 1 -88 ) ( ( 0.5 0 68 ) ( 0 0.03125 13 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
-( 0 1 0 -378 ) ( ( 0.03125 0 244 ) ( 0 0.04166666666666666 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
-( 1 0 0 384 ) ( ( 0.5 0 68 ) ( 0 0.04166666666666666 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
+( 0 1 0 -378 ) ( ( 0.03125 0 244 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
+( 1 0 0 384 ) ( ( 0.5 0 68 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
 ( 0 0 -1 64 ) ( ( 0.5 0 68 ) ( 0 0.03125 244 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
-( 0 -1 0 376 ) ( ( 0.03125 0 13 ) ( 0 0.04166666666666666 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
-( -1 0 0 -416 ) ( ( 0.5 0 189 ) ( 0 0.04166666666666666 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
+( 0 -1 0 376 ) ( ( 0.03125 0 13 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
+( -1 0 0 -416 ) ( ( 0.5 0 189 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_floor/a_sofloor1_d01aclean" 0 0 0
 }
 }
 }
@@ -811,7 +798,7 @@ patchDef2
 {
 "classname" "func_static"
 "name" "func_static_3"
-"gui" "guis/screens/cpu_two.gui"
+"gui" "guis/smolspacer/material_status.gui"
 "model" "func_static_3"
 "origin" "-277.394 54.5759 78"
 // primitive 0
@@ -991,7 +978,7 @@ patchDef2
 {
 "classname" "func_static"
 "name" "func_static_7"
-"gui" "guis/screens/cpu_two.gui"
+"gui" "guis/smolspacer/material_status.gui"
 "model" "func_static_7"
 "origin" "-60.869 144.782 78"
 // primitive 0
@@ -1033,7 +1020,7 @@ patchDef2
 {
 "classname" "func_static"
 "name" "func_static_10"
-"gui" "guis/screens/cpu_two.gui"
+"gui" "guis/smolspacer/material_status.gui"
 "model" "func_static_10"
 "origin" "39.108 -60.7431 78"
 // primitive 0
@@ -1075,7 +1062,7 @@ patchDef2
 {
 "classname" "func_static"
 "name" "func_static_12"
-"gui" "guis/screens/cpu_two.gui"
+"gui" "guis/smolspacer/material_status.gui"
 "model" "func_static_12"
 "origin" "-182.417 -152.72 78"
 // primitive 0
@@ -1095,10 +1082,11 @@ patchDef2
 // entity 41
 {
 "classname" "func_static"
-"name" "func_static_13"
+"name" "func_static_material_capacity"
 "model" "models/mapobjects/guiobjects/flatmonitor/flatmonitor.lwo"
 "origin" "-419 166 119"
 "rotation" "1 0 0 0 1 0 0 0 1"
+"gui" "guis/smolspacer/material_status.gui"
 }
 // entity 42
 {
@@ -1134,23 +1122,12 @@ patchDef2
 }
 // entity 46
 {
-"classname" "target_null"
-"name" "target_null_loader_carriage"
-"angle" "90.000000"
-"origin" "-400 213.5 76"
-"bind" "func_mover_loader_carriage"
-"gui" "guis/smolspacer/fabricator_clamp.gui"
-"gui_parm7" "#str_07249"
-"target0" "func_itemremove_1"
-}
-// entity 47
-{
 "classname" "item_fabricator_material"
 "name" "item_fabricator_material_1"
 "origin" "-448.5 5.5 34.8108"
 "rotation" "-1 0 0 0 1 0 0 0 -1"
 }
-// entity 48
+// entity 47
 {
 "classname" "func_mover"
 "name" "func_mover_loader_carriage"
@@ -1160,108 +1137,108 @@ patchDef2
 {
 brushDef3
 {
-( 0 0 1 -12 ) ( ( 0.004807692486792803 0 254.9230780871583 ) ( 0 0.03125 13 ) ) "textures/base_wall/sopanel36_og" 0 0 0
-( 0 1 0 -43 ) ( ( 0.03125 0 244.3749999999991 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/sopanel36_og" 0 0 0
-( 1 0 0 -16 ) ( ( 0.004807692486792803 0 254.9230780871584 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/sopanel36_og" 0 0 0
-( 0 0 -1 -12 ) ( ( 0.004807692486792803 0 254.9230780871577 ) ( 0 0.03125 243.9999999999999 ) ) "textures/base_wall/sopanel36_og" 0 0 0
+( 0 0 1 -12 ) ( ( 0.004807692486792803 0 254.9230804443359 ) ( 0 0.03125 13 ) ) "textures/base_wall/sopanel36_og" 0 0 0
+( 0 1 0 -43 ) ( ( 0.03125 0 244.375 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/sopanel36_og" 0 0 0
+( 1 0 0 -16 ) ( ( 0.004807692486792803 0 254.9230804443359 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/sopanel36_og" 0 0 0
+( 0 0 -1 -12 ) ( ( 0.004807692486792803 0 254.9230804443359 ) ( 0 0.03125 244 ) ) "textures/base_wall/sopanel36_og" 0 0 0
 ( 0 -1 0 -43 ) ( ( 0.03125 0 13 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/sopanel36_og" 0 0 0
-( -1 0 0 -16 ) ( ( 0.004807692486792803 0 2.076923104934394 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/sopanel36_og" 0 0 0
+( -1 0 0 -16 ) ( ( 0.004807692486792803 0 2.076923131942749 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/sopanel36_og" 0 0 0
+}
+}
+}
+// entity 48
+{
+"classname" "func_mover"
+"name" "func_mover_claw_top"
+"bind" "func_mover_loader_carriage"
+"model" "func_mover_claw_top"
+"origin" "-400 222 82"
+// primitive 0
+{
+brushDef3
+{
+( 1 0 0 -2 ) ( ( 0.25 1.13686837721616e-13 201 ) ( 7.105469709248365e-15 0.5 41.25 ) ) "textures/mcity/mchangar11" 0 0 0
+( -1 0 0 -2 ) ( ( 0.25 1.77635683940025e-15 56 ) ( 0 0.5 41.25 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 1 0 -2 ) ( ( 0.25 0 156.5 ) ( 0 0.5 41.25 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 -1 -1.5 ) ( ( 0 -0.25 100.5 ) ( 0.25 0 73 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 -0.5547001957893372 0.8320503234863281 0.1386783272027969 ) ( ( 0.25 0 100.5 ) ( 0 0.2773500978946686 64.15384674072266 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 1 -0.5 ) ( ( 0 0.25 100.5 ) ( -1 0 96 ) ) "textures/mcity/mchangar11" 0 0 0
 }
 }
 }
 // entity 49
 {
 "classname" "func_mover"
-"name" "func_mover_claw_top"
-"model" "func_mover_claw_top"
-"origin" "-400 222 82"
+"name" "func_mover_claw_left"
 "bind" "func_mover_loader_carriage"
+"model" "func_mover_claw_left"
+"origin" "-405 222 76"
 // primitive 0
 {
 brushDef3
 {
-( 1 0 0 -2 ) ( ( 0.2499999999996589 1.13686837721616e-13 200.9999999997199 ) ( 7.105469520718131e-15 0.4999999999993605 41.24999999994692 ) ) "textures/mcity/mchangar11" 0 0 0
-( -1 0 0 -2 ) ( ( 0.2500000000000923 1.77635683940025e-15 56.00000000002346 ) ( 0 0.5000000000001847 41.25000000001528 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 1 0 -2 ) ( ( 0.25 0 156.5 ) ( 0 0.5 41.25 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 0 -1 -1.5 ) ( ( 0 -0.25 100.4999999999994 ) ( 0.25 0 72.99999999995453 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 -0.5547001824703114 0.8320503035077889 0.1386783222507688 ) ( ( 0.2499999999999344 0 100.4999999999739 ) ( 0 0.2773500978945994 64.15384510760946 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 0 1 -0.5 ) ( ( 0 0.2500000000000213 100.5000000000091 ) ( -1.000000000000085 0 95.99999999994361 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 1 -1.5 ) ( ( 0.2499931901693344 0 201.0015106201172 ) ( 0 0.5 75.00001525878906 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 -1 -2.5 ) ( ( -0.2499931901693344 2.331468351712829e-15 55.99848175048828 ) ( 0 -0.5 75.00001525878906 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 1 0 -2.000015258789062 ) ( ( 0 0.25 19.375 ) ( -0.5 0 75.00001525878906 ) ) "textures/mcity/mchangar11" 0 0 0
+( 1 0 0 -0.999969482421875 ) ( ( 0 -0.25 237.625 ) ( 0.2499931901693344 0 73.00151824951172 ) ) "textures/mcity/mchangar11" 0 0 0
+( -0.8320503234863281 -0.5547001957893372 0 -0.2774246037006378 ) ( ( 0 -0.25 237.625 ) ( 0.2773500978946686 0 113.9230651855469 ) ) "textures/mcity/mchangar11" 0 0 0
+( -1 0 0 -1.000030517578125 ) ( ( 0 -0.25 237.625 ) ( 0.9998910427093506 0 95.97560882568359 ) ) "textures/mcity/mchangar11" 0 0 0
 }
 }
 }
 // entity 50
 {
 "classname" "func_mover"
-"name" "func_mover_claw_left"
-"model" "func_mover_claw_left"
-"origin" "-405 222 76"
+"name" "func_mover_claw_right"
 "bind" "func_mover_loader_carriage"
+"model" "func_mover_claw_right"
+"origin" "-394 222 76"
 // primitive 0
 {
 brushDef3
 {
-( 0 0 1 -1.5 ) ( ( 0.2499931901694197 0 201.0015121399319 ) ( 0 0.5000000000002132 75.0000152589073 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 0 -1 -2.5 ) ( ( -0.2499931901694384 2.331468351712829e-15 55.99848023059712 ) ( 0 -0.5000000000002061 75.00001525891093 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 1 0 -2.000015258789062 ) ( ( 0 0.25 19.37499999999999 ) ( -0.5 0 75.00001525878906 ) ) "textures/mcity/mchangar11" 0 0 0
-( 1 0 0 -0.999969482421875 ) ( ( 0 -0.25 237.6249999999354 ) ( 0.2499931901693344 0 73.00151976939424 ) ) "textures/mcity/mchangar11" 0 0 0
-( -0.8320503035077889 -0.5547001824703114 0 -0.2774246054733283 ) ( ( 0 -0.2499999999999574 237.625 ) ( 0.2773500978946293 0 113.923063552447 ) ) "textures/mcity/mchangar11" 0 0 0
-( -1 0 0 -1.000030517578125 ) ( ( 0 -0.2499999999999432 237.6250000000027 ) ( 0.9998910427090948 0 95.975607395113 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 -1 -2.5 ) ( ( 0.2500017583370209 1.70530256582424e-13 200.9996337890625 ) ( 0 0.5 59.25004577636719 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 1 -1.5 ) ( ( -0.2500017583370209 2.55351295663786e-15 56.00036239624023 ) ( 0 -0.5 59.25004577636719 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 1 0 -1.9998779296875 ) ( ( 0 -0.25 237.625 ) ( 0.5 0 59.25004577636719 ) ) "textures/mcity/mchangar11" 0 0 0
+( -1 0 0 -1.499908447265625 ) ( ( 0 0.25 19.375 ) ( -0.2500017583370209 0 72.99964141845703 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0.8320503234863281 -0.5547001957893372 0 0.1385352164506912 ) ( ( 0 0.25 19.375 ) ( -0.2773500978946686 0 118.9230728149414 ) ) "textures/mcity/mchangar11" 0 0 0
+( 1 0 0 -0.500091552734375 ) ( ( 0 0.25 19.375 ) ( -1.000027894973755 0 96.00612640380859 ) ) "textures/mcity/mchangar11" 0 0 0
 }
 }
 }
 // entity 51
 {
 "classname" "func_mover"
-"name" "func_mover_claw_right"
-"model" "func_mover_claw_right"
-"origin" "-394 222 76"
+"name" "func_mover_claw_bottom"
 "bind" "func_mover_loader_carriage"
+"model" "func_mover_claw_bottom"
+"origin" "-400 222 70"
 // primitive 0
 {
 brushDef3
 {
-( 0 0 -1 -2.5 ) ( ( 0.250001758337703 1.70530256582424e-13 200.9996303913649 ) ( 0 0.5000000000013074 59.25004577575601 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 0 1 -1.5 ) ( ( -0.2500017583368317 2.55351295663786e-15 56.00036197894508 ) ( 0 -0.4999999999996163 59.25004577675281 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 1 0 -1.9998779296875 ) ( ( 0 -0.25 237.625 ) ( 0.5 0 59.25004577636719 ) ) "textures/mcity/mchangar11" 0 0 0
-( -1 0 0 -1.499908447265625 ) ( ( 0 0.2500000000000187 19.37500000000136 ) ( -0.2500017583370351 0 72.99963802097864 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0.8320503035077889 -0.5547001824703114 0 0.1385352171827208 ) ( ( 0 0.2499999999999961 19.37499999999971 ) ( -0.2773500978946686 0 118.9230711818554 ) ) "textures/mcity/mchangar11" 0 0 0
-( 1 0 0 -0.500091552734375 ) ( ( 0 0.25 19.37500000000024 ) ( -1.000027894973755 0 96.00612974155365 ) ) "textures/mcity/mchangar11" 0 0 0
+( -1 0 0 -2.000030517578125 ) ( ( -0.2499982714653015 0 201.0003814697266 ) ( 0 -0.5 93.25 ) ) "textures/mcity/mchangar11" 0 0 0
+( 1 0 0 -1.999969482421875 ) ( ( -0.2499982714653015 5.218048215738236e-15 55.99961853027344 ) ( 0 -0.5 93.25 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 1 0 -2.000015258789062 ) ( ( -0.25 0 100.5000076293945 ) ( 0 -0.5 93.25 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 1 -1.5 ) ( ( 0 -0.25 156.5 ) ( 0.2499982714653015 0 73.00038146972656 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 -0.5547001957893372 -0.8320503234863281 0.1386748552322388 ) ( ( -0.25 0 156.5 ) ( 0 -0.2773500978946686 40.76922988891602 ) ) "textures/mcity/mchangar11" 0 0 0
+( 0 0 -1 -0.5 ) ( ( 0 0.25 156.5 ) ( -0.999972403049469 0 95.99384307861328 ) ) "textures/mcity/mchangar11" 0 0 0
 }
 }
 }
 // entity 52
 {
-"classname" "func_mover"
-"name" "func_mover_claw_bottom"
-"model" "func_mover_claw_bottom"
-"origin" "-400 222 70"
-"bind" "func_mover_loader_carriage"
-// primitive 0
-{
-brushDef3
-{
-( -1 0 0 -2.000030517578125 ) ( ( -0.2499982714653441 0 201.0003832578223 ) ( 0 -0.5000000000000995 93.24999999997544 ) ) "textures/mcity/mchangar11" 0 0 0
-( 1 0 0 -1.999969482421875 ) ( ( -0.2499982714653467 5.218048215738236e-15 55.99961674214781 ) ( 0 -0.5000000000000782 93.24999999997635 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 1 0 -2.000015258789062 ) ( ( -0.25 0 100.5000076293945 ) ( 0 -0.5 93.25 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 0 1 -1.5 ) ( ( 0 -0.2499999999998721 156.5000000000127 ) ( 0.2499982714651807 0 73.00038325788046 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 -0.5547001824703114 -0.8320503035077889 0.1386748589833928 ) ( ( -0.2500000000000284 0 156.5000000001164 ) ( 0 -0.2773500978946973 40.76923016318169 ) ) "textures/mcity/mchangar11" 0 0 0
-( 0 0 -1 -0.5 ) ( ( 0 0.25 156.5000000007276 ) ( -0.9999724030494974 0 95.99384057470525 ) ) "textures/mcity/mchangar11" 0 0 0
-}
-}
-}
-// entity 53
-{
 "classname" "light"
 "name" "light_20"
-"origin" "-400 194.5 76"
 "_color" "1.000 0.145 0.209"
-"texture" "lights/strobevent01"
 "light_center" "0 0 0"
 "light_radius" "21 24.5 19.5"
-"parallel" "0"
 "noshadows" "1"
+"origin" "-400 194.5 76"
+"parallel" "0"
+"texture" "lights/strobevent01"
 }
-// entity 54
+// entity 53
 {
 "classname" "func_mover"
 "name" "func_mover_loader_door"
@@ -1271,20 +1248,84 @@ brushDef3
 {
 brushDef3
 {
-( 0 0 1 -12 ) ( ( 0.1666666666666288 0 227.4999993642159 ) ( 0 0.03125 13 ) ) "textures/base_wall/a_lflift_d" 0 0 0
-( 0 1 0 -1.5 ) ( ( 0.03125 0 243.9999999999964 ) ( 0 0.04166666666666666 3.666666746139525 ) ) "textures/base_wall/a_lflift_d" 0 0 0
-( 1 0 0 -16 ) ( ( 0.1666666666666288 0 227.4999993642159 ) ( 0 0.04166666666666666 3.666666746139526 ) ) "textures/base_wall/a_lflift_d" 0 0 0
-( 0 0 -1 -12 ) ( ( 0.1666666666666288 0 227.4999993642159 ) ( 0 0.03125 244 ) ) "textures/base_wall/a_lflift_d" 0 0 0
-( 0 -1 0 -1 ) ( ( 0.03125 0 12.99999999999999 ) ( 0 0.04166666666666666 3.666666746139525 ) ) "textures/base_wall/a_lflift_d" 0 0 0
-( -1 0 0 -16 ) ( ( 0.1666666666666672 0 29.50000063578295 ) ( 0 0.04166666666666666 3.666666746139526 ) ) "textures/base_wall/a_lflift_d" 0 0 0
+( 0 0 1 -12 ) ( ( 0.1666666716337204 0 227.5 ) ( 0 0.03125 13 ) ) "textures/base_wall/a_lflift_d" 0 0 0
+( 0 1 0 -1.5 ) ( ( 0.03125 0 244 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/a_lflift_d" 0 0 0
+( 1 0 0 -16 ) ( ( 0.1666666716337204 0 227.5 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/a_lflift_d" 0 0 0
+( 0 0 -1 -12 ) ( ( 0.1666666716337204 0 227.5 ) ( 0 0.03125 244 ) ) "textures/base_wall/a_lflift_d" 0 0 0
+( 0 -1 0 -1 ) ( ( 0.03125 0 13 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/a_lflift_d" 0 0 0
+( -1 0 0 -16 ) ( ( 0.1666666716337204 0 29.5 ) ( 0 0.0416666679084301 3.666666746139526 ) ) "textures/base_wall/a_lflift_d" 0 0 0
 }
 }
 }
-// entity 55
+// entity 54
 {
 "classname" "func_itemremove"
 "name" "func_itemremove_1"
+"angle" "-90.000000"
 "origin" "-380.5 164.5 102"
 "remove" "#str_07249"
-"angle" "-90.000000"
+}
+// entity 55
+{
+"classname" "func_static"
+"name" "func_static_loader_control_panel"
+"gui" "guis/smolspacer/loader_control.gui"
+"model" "func_static_loader_control_panel"
+"origin" "-438 166 76"
+// primitive 0
+{
+patchDef2
+{
+"textures/common/entityGui"
+( 3 3 0 0 0 )
+(
+( ( -449 165.5 66 -2.220446049250313e-16 1 ) ( -449 165.5 76 -1.110223024625157e-16 0.5 ) ( -449 165.5 86 0 -5.551115123125783e-17 ) )
+( ( -437.5 165.5 66 0.5 1 ) ( -437.5 165.5 76 0.5 0.5 ) ( -437.5 165.5 86 0.5 2.775557561562891e-17 ) )
+( ( -426 165.5 66 1 1 ) ( -426 165.5 76 1 0.5 ) ( -426 165.5 86 1 3.608224830031759e-16 ) )
+)
+}
+}
+}
+// entity 56
+{
+"classname" "func_static"
+"name" "func_static_loader_carriage_recepticle"
+"bind" "func_mover_loader_carriage"
+"gui" "guis/smolspacer/loader_clamp.gui"
+"gui_parm7" "#str_07249"
+"model" "func_static_loader_carriage_recepticle"
+"origin" "-400 216 76"
+"hide" "1"
+// primitive 0
+{
+brushDef3
+{
+( 0 0 1 -6.5 ) ( ( 0.03125 0 0 ) ( 0 0.03125 -0.015625 ) ) "textures/common/entityGui" 0 0 0
+( 0 1 0 -2 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) "textures/common/entityGui" 0 0 0
+( 1 0 0 -6 ) ( ( 0.03125 0 5.684341886080801e-14 ) ( 0 0.03125 0 ) ) "textures/common/entityGui" 0 0 0
+( 0 0 -1 -6.5 ) ( ( 0.03125 0 -5.684341886080801e-14 ) ( 0 0.03125 0.015625 ) ) "textures/common/entityGui" 0 0 0
+( 0 -1 0 -2 ) ( ( 0.03125 0 0 ) ( 0 0.03125 0 ) ) "textures/common/entityGui" 0 0 0
+( -1 0 0 -6 ) ( ( 0.03125 0 5.684341886080801e-14 ) ( 0 0.03125 0 ) ) "textures/common/entityGui" 0 0 0
+}
+}
+}
+// entity 57
+{
+"classname" "func_static"
+"name" "func_static_capsule"
+"origin" "-399.5 223.905 75.9055"
+"model" "models/mapobjects/utility/tecknob2/tecknob2.lwo"
+"rotation" "0 0 -1 1 0 0 0 -1 0"
+"bind" "func_mover_loader_carriage"
+"hide" "1"
+}
+// entity 58
+{
+"classname" "light"
+"name" "light_21"
+"origin" "-413 43 193"
+"light_center" "0 0 0"
+"light_radius" "320 320 320"
+"texture" "lights/vivlight"
+"_color" "0.559 0.561 0.450"
 }

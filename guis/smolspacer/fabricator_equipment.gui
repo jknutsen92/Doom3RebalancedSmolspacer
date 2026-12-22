@@ -36,6 +36,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"                    "item_armor_security";
+                set "gui::cost"                         "8";
                 set "ArmorSecurityTitle::bordercolor"   "0 1 0 1";
                 set "ArmorSecurityTitle::forecolor"     "0 1 0 1";
 
@@ -66,6 +67,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"                    "item_armor_shard";
+                set "gui::cost"                         "1";
                 set "ArmorShardTitle::bordercolor"      "0 1 0 1";
                 set "ArmorShardTitle::forecolor"        "0 1 0 1";
 
@@ -96,6 +98,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"                    "item_medkit_small";
+                set "gui::cost"                         "3";
                 set "MedkitTitle::bordercolor"          "0 1 0 1";
                 set "MedkitTitle::forecolor"            "0 1 0 1";
 
@@ -126,6 +129,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"                    "powerup_adrenaline";
+                set "gui::cost"                         "7";
                 set "StimTitle::bordercolor"            "0 1 0 1";
                 set "StimTitle::forecolor"              "0 1 0 1";
 
@@ -191,6 +195,27 @@ windowDef Desktop {
             else {
                 set "visible"   "0";
             }
+        }
+    }
+
+    windowDef MaterialErrorScreen {
+        rect        80, 180, 540, 180
+        text        "ERROR: Insufficient Fabrication Materials"
+        textscale   1.1
+        forecolor   1, 0, 0, 1
+        visible     0
+
+        OnEvent {
+            if ("gui::state" == 2) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        onAction {
+            set "gui::state"    "0";
         }
     }
 }

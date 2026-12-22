@@ -36,6 +36,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"            "weapon_handgrenade";
+                set "gui::cost"                 "6";
                 set "GrenadesTitle::bordercolor" "0 1 0 1";
                 set "GrenadesTitle::forecolor"   "0 1 0 1";
 
@@ -63,8 +64,9 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"            "ammo_rockets_large";
-                set "RocketsTitle::bordercolor"  "0 1 0 1";
-                set "RocketsTitle::forecolor"    "0 1 0 1";
+                set "gui::cost"                 "10";
+                set "RocketsTitle::bordercolor" "0 1 0 1";
+                set "RocketsTitle::forecolor"   "0 1 0 1";
 
                 set "GrenadesTitle::bordercolor" "1 1 1 1";
                 set "GrenadesTitle::forecolor"   "1 1 1 1";
@@ -90,6 +92,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"            "ammo_fuel_small";
+                set "gui::cost"                 "5";
                 set "FuelTitle::bordercolor"    "0 1 0 1";
                 set "FuelTitle::forecolor"      "0 1 0 1";
 
@@ -152,6 +155,27 @@ windowDef Desktop {
             else {
                 set "visible"   "0";
             }
+        }
+    }
+
+    windowDef MaterialErrorScreen {
+        rect        80, 180, 540, 180
+        text        "ERROR: Insufficient Fabrication Materials"
+        textscale   1.1
+        forecolor   1, 0, 0, 1
+        visible     0
+
+        OnEvent {
+            if ("gui::state" == 2) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        onAction {
+            set "gui::state"    "0";
         }
     }
 }

@@ -36,6 +36,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"            "ammo_bullets_large";
+                set "gui::cost"                 "5";
                 set "BulletsTitle::bordercolor" "0 1 0 1";
                 set "BulletsTitle::forecolor"   "0 1 0 1";
 
@@ -66,6 +67,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"            "ammo_shells_large";
+                set "gui::cost"                 "5";
                 set "ShellsTitle::bordercolor"  "0 1 0 1";
                 set "ShellsTitle::forecolor"    "0 1 0 1";
 
@@ -96,6 +98,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"            "ammo_clip_large";
+                set "gui::cost"                 "5";
                 set "ClipTitle::bordercolor"    "0 1 0 1";
                 set "ClipTitle::forecolor"      "0 1 0 1";
 
@@ -126,6 +129,7 @@ windowDef Desktop {
 
             onAction {
                 set "gui::selection"            "ammo_belt_small";
+                set "gui::cost"                 "5";
                 set "BeltTitle::bordercolor"    "0 1 0 1";
                 set "BeltTitle::forecolor"      "0 1 0 1";
 
@@ -184,13 +188,34 @@ windowDef Desktop {
         forecolor   1, 1, 1, 1
         visible     0
 
-        OnEvent {
+        onEvent {
             if ("gui::state" == 1) {
                 set "visible"   "1";
             }
             else {
                 set "visible"   "0";
             }
+        }
+    }
+
+    windowDef MaterialErrorScreen {
+        rect        80, 180, 540, 180
+        text        "ERROR: Insufficient Fabrication Materials"
+        textscale   1.1
+        forecolor   1, 0, 0, 1
+        visible     0
+
+        OnEvent {
+            if ("gui::state" == 2) {
+                set "visible"   "1";
+            }
+            else {
+                set "visible"   "0";
+            }
+        }
+
+        onAction {
+            set "gui::state"    "0";
         }
     }
 }
