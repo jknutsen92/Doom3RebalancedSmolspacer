@@ -1070,6 +1070,19 @@ scriptEvent float	getClipCount(float index);
 
 scriptEvent void	setClipCount(float index, float amount);
 
+
+// Search player inventory for weapon identified by EntityDef name
+scriptEvent float	hasWeapon(string classname);
+
+// Removes weapon by EntityDef name
+scriptEvent void 	removeWeapon(string classname);
+
+// Gets the count of the ammo classname in the player's inventory
+scriptEvent float	getAmmoCount(string classname);
+
+// Sets the count of the ammo classname in the player's inventory
+scriptEvent void	setAmmoCount(string classname, float count);
+
 /***********************************************************************
 
 	path nodes

@@ -6,3 +6,41 @@ textures/mapobjects/target_sillouette {
     cardboard
     diffusemap      textures/object/target_sillouette.tga  
 }
+
+textures/base_trim/treadpanel_scroll
+{
+	qer_editorimage textures/base_trim/treadpanel.tga
+    {
+        if (parm7)
+        blend   diffusemap
+        map     textures/base_trim/treadpanel_d.tga
+        scroll  0, time * parm4
+    }
+    {
+        if (parm7 == 0)
+        blend   diffusemap
+        map     textures/base_trim/treadpanel_d.tga
+    }
+    {
+        if (parm7)
+        blend   specularmap	
+        map     textures/base_trim/treadpanel_s.tga
+        scroll  0, time * parm4
+    }
+    {
+        if (parm7 == 0)
+        blend   specularmap	
+        map     textures/base_trim/treadpanel_s.tga
+    }
+    {
+        if (parm7)
+        blend   bumpmap	    
+        map     textures/base_trim/treadpanel_local.tga
+        scroll  0, time * parm4
+    }
+    {
+        if (parm7 == 0)
+        blend   bumpmap	    
+        map     textures/base_trim/treadpanel_local.tga
+    }
+}
